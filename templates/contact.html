@@ -1,0 +1,45 @@
+{% extends 'base.html' %}
+{% load i18n %}
+
+{% block title %}{% trans "Aloqa" %} — ShopFlow{% endblock %}
+
+{% block content %}
+<div class="contact-grid">
+    <div>
+        <h1>{% trans "Aloqa" %}</h1>
+        <p class="muted">{% trans "Mahsulot, buyurtma yoki hamkorlik bo'yicha savolingiz bo'lsa, qo'ng'iroq qiling yoki yozing." %}</p>
+        <ul class="contact-list">
+            <li><svg class="icon"><use href="#i-phone"/></svg><div><small>{% trans "Telefon" %}</small>{{ info.phone|default:"+998 77 712 07 19" }}</div></li>
+            <li><svg class="icon"><use href="#i-mail"/></svg><div><small>{% trans "Elektron pochta" %}</small>{{ info.email|default:"kh1kmatof.official@gmail.com" }}</div></li>
+            <li><svg class="icon"><use href="#i-map-pin"/></svg><div><small>{% trans "Manzil" %}</small>{{ info.address|default:"Toshkent, O'zbekiston" }}</div></li>
+        </ul>
+        <p class="muted small">{% trans "Javob berish vaqti odatda 1 ish kuni ichida." %}</p>
+    </div>
+
+    <section class="panel">
+        <h2>{% trans "Xabar yuborish" %}</h2>
+        <form method="post">
+            {% csrf_token %}
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="m-name">{% trans "Ismingiz" %} *</label>
+                    <input type="text" id="m-name" name="name" value="{% if user.is_authenticated %}{{ user.get_full_name|default:user.username }}{% endif %}" autocomplete="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="m-email">{% trans "Email" %} *</label>
+                    <input type="email" id="m-email" name="email" value="{% if user.is_authenticated %}{{ user.email }}{% endif %}" autocomplete="email" required>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="m-subject">{% trans "Mavzu" %}</label>
+                <input type="text" id="m-subject" name="subject">
+            </div>
+            <div class="form-group">
+                <label for="m-text">{% trans "Xabar" %} *</label>
+                <textarea id="m-text" name="message" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg">{% trans "Yuborish" %}</button>
+        </form>
+    </section>
+</div>
+{% endblock %}

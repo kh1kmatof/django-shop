@@ -1,0 +1,1033 @@
+#
+msgid ""
+msgstr ""
+"Language: ru\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "%(email)s yangiliklarga muvaffaqiyatli obuna bo'ldi!"
+msgstr "%(email)s успешно подписан на новости!"
+
+msgid "%(n)s ta mahsulot"
+msgstr "Товаров: %(n)s"
+
+msgid "%(n)s ta mahsulot topildi"
+msgstr "Найдено товаров: %(n)s"
+
+msgid "%(name)s o'chirildi."
+msgstr "%(name)s удалён."
+
+msgid "%(name)s savatga qo'shildi"
+msgstr "%(name)s добавлен в корзину"
+
+msgid "1 yillik rasmiy kafolat"
+msgstr "1 год официальной гарантии"
+
+msgid ""
+"12 oygacha boshlang'ich to'lovsiz va ortiqcha hujjatlarsiz xarid qiling."
+msgstr "Покупайте в рассрочку до 12 месяцев без первоначального взноса."
+
+msgid "24/7 qo'llab-quvvatlash"
+msgstr "Поддержка 24/7"
+
+msgid "Akkaunt"
+msgstr "Аккаунт"
+
+msgid "Aksessuarlar"
+msgstr "Аксессуары"
+
+msgid "Allaqachon hisobingiz bormi?"
+msgstr "Уже есть аккаунт?"
+
+msgid "Alohida Admin Panel"
+msgstr "Своя Админ-панель"
+
+msgid "Aloqa"
+msgstr "Контакты"
+
+msgid "Amallar"
+msgstr "Действия"
+
+msgid "Aqlli soatlar"
+msgstr "Смарт-часы"
+
+msgid "Arzonidan boshlash"
+msgstr "Сначала дешевле"
+
+msgid "Arzonidan qimmatiga"
+msgstr "Сначала дешевле"
+
+msgid "Asosiy"
+msgstr "Главная"
+
+msgid "Asosiy sahifa"
+msgstr "Главная страница"
+
+msgid "Audio"
+msgstr "Аудио"
+
+msgid "BOG'LANISH"
+msgstr "СВЯЗАТЬСЯ"
+
+msgid "Baho"
+msgstr "Оценка"
+
+msgid "Bahoyingiz"
+msgstr "Ваша оценка"
+
+msgid "Barcha brendlar"
+msgstr "Все бренды"
+
+msgid "Barcha kategoriyalar"
+msgstr "Все категории"
+
+msgid "Barcha mahsulotlar"
+msgstr "Все товары"
+
+msgid "Barcha mahsulotlarni ko'rish"
+msgstr "Показать все товары"
+
+msgid ""
+"Barcha qurilmalar IMEI ro'yxatidan o'tgan va rasmiy servis kafolatiga ega."
+msgstr ""
+"Все устройства зарегистрированы по IMEI и имеют официальную сервисную "
+"гарантию."
+
+msgid "Barchasi"
+msgstr "Все"
+
+msgid "Barchasini ko'rish"
+msgstr "Смотреть все"
+
+msgid "Batafsil"
+msgstr "Подробнее"
+
+msgid "Bekor qilindi"
+msgstr "Отменён"
+
+msgid "Bepul"
+msgstr "Бесплатно"
+
+msgid ""
+"Birinchi buyurtmangizni rasmiylashtiring va uni shu sahifada kuzatib boring."
+msgstr "Оформите свой первый заказ и отслеживайте его здесь."
+
+msgid "Biz haqimizda"
+msgstr "О нас"
+
+msgid "Bog'lanish"
+msgstr "Связаться"
+
+msgid "Bosh sahifada (ommabop) ko'rsatish"
+msgstr "Показывать на главной (популярное)"
+
+msgid "Boshqa kalit so'z yoki filtrlarni sinab ko'ring."
+msgstr "Попробуйте другой запрос или фильтры."
+
+msgid "Boshqaruv markazi"
+msgstr "Центр управления"
+
+msgid "Boshqaruv paneli"
+msgstr "Панель управления"
+
+msgid "Brend"
+msgstr "Бренд"
+
+msgid "Bu email allaqachon ro'yxatdan o'tgan!"
+msgstr "Этот email уже зарегистрирован!"
+
+msgid "Buyurtma"
+msgstr "Заказ"
+
+msgid "Buyurtma #%(id)s holati yangilandi."
+msgstr "Статус заказа #%(id)s обновлён."
+
+msgid "Buyurtma berish"
+msgstr "Оформить заказ"
+
+msgid "Buyurtma berish uchun avval savatga mahsulot qo'shing."
+msgstr "Для оформления заказа сначала добавьте товары в корзину."
+
+msgid "Buyurtma xulosasi"
+msgstr "Итог заказа"
+
+msgid "Buyurtmalar"
+msgstr "Заказы"
+
+msgid "Buyurtmalar topilmadi"
+msgstr "Заказы не найдены"
+
+msgid "Buyurtmalarim"
+msgstr "Мои заказы"
+
+msgid "Buyurtmangiz #%(id)s qabul qilindi! Tez orada operatorimiz bog'lanadi."
+msgstr "Заказ #%(id)s принят! Скоро с вами свяжется оператор."
+
+msgid "Buyurtmani rasmiylashtirish"
+msgstr "Перейти к оформлению"
+
+msgid "Buyurtmani tasdiqlash"
+msgstr "Подтвердить заказ"
+
+msgid "Chegirmadagi mahsulotlar"
+msgstr "Товары со скидкой"
+
+msgid "Chiqish"
+msgstr "Выйти"
+
+msgid "Dan"
+msgstr "От"
+
+msgid "Dashboard"
+msgstr "Панель"
+
+msgid "Django ORM, jonli AJAX savat, tezkor qidiruv va moslashuvchan dizayn."
+msgstr "Django ORM, живая AJAX-корзина, быстрый поиск и адаптивный дизайн."
+
+msgid "Do'kon egasi uchun maxsus /dashboard/ boshqaruv va statistika markazi."
+msgstr ""
+"Специальный центр управления и статистики /dashboard/ для владельца "
+"магазина."
+
+msgid "Elektron pochta"
+msgstr "Электронная почта"
+
+msgid "Email"
+msgstr "Email"
+
+msgid "Email manzilingiz..."
+msgstr "Ваш email..."
+
+msgid "Eng yangi"
+msgstr "Новинки"
+
+msgid "Eski narxi"
+msgstr "Старая цена"
+
+msgid "F.I.O"
+msgstr "Ф.И.О."
+
+msgid "Familiya"
+msgstr "Фамилия"
+
+msgid "Faollik"
+msgstr "Активность"
+
+msgid "Faqat omborda borlar"
+msgstr "Только в наличии"
+
+msgid "Fikringiz"
+msgstr "Ваш отзыв"
+
+msgid "Fikrlar"
+msgstr "Отзывы"
+
+msgid "Filtrlar"
+msgstr "Фильтры"
+
+msgid "Gacha"
+msgstr "До"
+
+msgid "Google orqali davom etish"
+msgstr "Продолжить через Google"
+
+msgid "Google orqali kirish"
+msgstr "Войти через Google"
+
+msgid "Haqiqatan ham o'chirmoqchimisiz?"
+msgstr "Действительно удалить?"
+
+msgid ""
+"Har bir qurilma rasmiy kafolat bilan beriladi. Buyurtmani kuryer yetkazadi, "
+"to'lovni karta, naqd pul yoki 12 oyga bo'lib amalga oshirish mumkin."
+msgstr ""
+"На каждое устройство действует официальная гарантия. Заказ привозит курьер, "
+"оплатить можно картой, наличными или в рассрочку на 12 месяцев."
+
+msgid "Hisob yaratish"
+msgstr "Создать аккаунт"
+
+msgid "Hisobdan chiqdingiz."
+msgstr "Вы вышли из аккаунта."
+
+msgid "Hisobingiz yo'qmi?"
+msgstr "Нет аккаунта?"
+
+msgid "Holat"
+msgstr "Статус"
+
+msgid "Hozir katalogda %(brands)s ta brendning %(products)s ta mahsuloti bor."
+msgstr "Сейчас в каталоге товаров: %(products)s, брендов: %(brands)s."
+
+msgid "Hozir olish"
+msgstr "Купить сейчас"
+
+msgid "Hozir sotib olish"
+msgstr "Купить сейчас"
+
+msgid "Hozircha buyurtmalar yo'q"
+msgstr "Заказов пока нет"
+
+msgid "Hozircha faollik qayd etilmagan."
+msgstr "Активности пока нет."
+
+msgid "Hozircha mahsulotlar yo'q."
+msgstr "Товаров пока нет."
+
+msgid "Hozircha obunachilar yo'q."
+msgstr "Подписчиков пока нет."
+
+msgid "Hozircha sharhlar yo'q."
+msgstr "Отзывов пока нет."
+
+msgid "Hozircha sharhlar yo'q. Birinchi bo'lib fikr qoldiring!"
+msgstr "Отзывов пока нет. Оставьте первый отзыв!"
+
+msgid "Hozircha xabarlar yo'q."
+msgstr "Сообщений пока нет."
+
+msgid "Iltimos, barcha majburiy maydonlarni to'ldiring."
+msgstr "Пожалуйста, заполните все обязательные поля."
+
+msgid "Iltimos, ism, telefon va manzilni to'ldiring."
+msgstr "Пожалуйста, заполните имя, телефон и адрес."
+
+msgid ""
+"Interfeys hamda bazadagi barcha mahsulotlar O'zbek, Rus va Ingliz tillarida."
+msgstr ""
+"Интерфейс и все товары в базе на узбекском, русском и английском языках."
+
+msgid "Ism"
+msgstr "Имя"
+
+msgid "Ismingiz"
+msgstr "Ваше имя"
+
+msgid "Ismingiz va sharh matnini kiriting."
+msgstr "Введите ваше имя и текст отзыва."
+
+msgid "Jami"
+msgstr "Итого"
+
+msgid "Jarayonda"
+msgstr "В обработке"
+
+msgid "Javob berish vaqti odatda 1 ish kuni ichida."
+msgstr "Обычно отвечаем в течение 1 рабочего дня."
+
+msgid "Karta orqali (Uzcard / Humo / Visa)"
+msgstr "Картой (Uzcard / Humo / Visa)"
+
+msgid "Katalog"
+msgstr "Каталог"
+
+msgid "Katalogdan o'zingizga yoqqan texnikani tanlang va savatga qo'shing."
+msgstr "Выберите понравившуюся технику в каталоге и добавьте в корзину."
+
+msgid "Katalogga o'tish"
+msgstr "Перейти в каталог"
+
+msgid "Katalogni ko'rish"
+msgstr "Смотреть каталог"
+
+msgid "Katalogni ochish"
+msgstr "Открыть каталог"
+
+msgid "Kategoriya"
+msgstr "Категория"
+
+msgid "Kategoriyalar"
+msgstr "Категории"
+
+msgid "Kirish"
+msgstr "Войти"
+
+msgid "Kirish sahifasiga qaytish"
+msgstr "Вернуться ко входу"
+
+msgid "Ko'p tilli tizim"
+msgstr "Мультиязычность"
+
+msgid "Kod"
+msgstr "Код"
+
+msgid "Kontaktlar"
+msgstr "Контакты"
+
+msgid "Kuryer uchun izoh"
+msgstr "Комментарий курьеру"
+
+msgid "Login/Email yoki parol noto'g'ri!"
+msgstr "Неверный логин/email или пароль!"
+
+msgid "Ma'lumotlaringizni tekshiring yoki tahrirlang va tasdiqlang."
+msgstr "Проверьте или отредактируйте ваши данные и подтвердите."
+
+msgid "Mahsulot"
+msgstr "Товар"
+
+msgid "Mahsulot haqida savol"
+msgstr "Вопрос о товаре"
+
+msgid "Mahsulot haqida taassurotingiz..."
+msgstr "Ваши впечатления о товаре..."
+
+msgid "Mahsulot ma'lumotlari yangilandi!"
+msgstr "Данные товара обновлены!"
+
+msgid "Mahsulot nomi..."
+msgstr "Название товара..."
+
+msgid "Mahsulot omborda tugagan"
+msgstr "Товар закончился на складе"
+
+msgid "Mahsulot qidirish..."
+msgstr "Поиск товаров..."
+
+msgid "Mahsulot qo'shish"
+msgstr "Добавить товар"
+
+msgid "Mahsulot savatdan o'chirildi"
+msgstr "Товар удалён из корзины"
+
+msgid "Mahsulot topilmadi"
+msgstr "Товары не найдены"
+
+msgid ""
+"Mahsulot, buyurtma yoki hamkorlik bo'yicha savolingiz bo'lsa, qo'ng'iroq "
+"qiling yoki yozing."
+msgstr ""
+"Позвоните или напишите нам, если есть вопрос о товаре, заказе или "
+"сотрудничестве."
+
+msgid "Mahsulotlar"
+msgstr "Товары"
+
+msgid "Mahsulotlar soni"
+msgstr "Количество товаров"
+
+msgid ""
+"Mahsulotlar, buyurtma yoki hamkorlik bo'yicha savolingiz bo'lsa formani "
+"to'ldiring — xabaringiz to'g'ridan-to'g'ri boshqaruv paneliga tushadi."
+msgstr ""
+"Если есть вопросы по товарам, заказам или сотрудничеству — заполните форму, "
+"сообщение попадёт прямо в панель управления."
+
+msgid ""
+"Mahsulotlar, buyurtmalar, xabarlar va obunachilarni bitta joydan boshqaring."
+msgstr ""
+"Управляйте товарами, заказами, сообщениями и подписчиками в одном месте."
+
+msgid "Mahsulotlarni ko'rish"
+msgstr "Смотреть товары"
+
+msgid "Mahsulotni tahrirlash"
+msgstr "Редактировать товар"
+
+msgid "Manzil"
+msgstr "Адрес"
+
+msgid "Marketing"
+msgstr "Маркетинг"
+
+msgid "Masalan: 18:00 dan keyin qo‘ng‘iroq qiling"
+msgstr "Например: позвоните после 18:00"
+
+msgid "Mavjud"
+msgstr "В наличии"
+
+msgid "Mavzu"
+msgstr "Тема"
+
+msgid "Mavzuni almashtirish"
+msgstr "Сменить тему"
+
+msgid "Maxsus taklif"
+msgstr "Спецпредложение"
+
+msgid "Mening buyurtmalarim"
+msgstr "Мои заказы"
+
+msgid "Menyu"
+msgstr "Меню"
+
+msgid "Mijoz"
+msgstr "Клиент"
+
+msgid "Mijozlar bahosi"
+msgstr "Оценка клиентов"
+
+msgid "Mijozlar sharhlari"
+msgstr "Отзывы покупателей"
+
+msgid "Muallif"
+msgstr "Автор"
+
+msgid "Muddatli to'lov"
+msgstr "Рассрочка"
+
+msgid "Muddatli to'lov (12 oy)"
+msgstr "Рассрочка (12 мес.)"
+
+msgid ""
+"Mutaxassislarimiz sizga eng mos texnikani tanlashda har doim yordam beradi."
+msgstr "Наши специалисты всегда помогут подобрать подходящую технику."
+
+msgid "Muvaffaqiyatli buyurtmalar"
+msgstr "Успешных заказов"
+
+msgid "Narx oralig'i (so'm)"
+msgstr "Диапазон цен (сум)"
+
+msgid "Narxi"
+msgstr "Цена"
+
+msgid "Noutbuklar"
+msgstr "Ноутбуки"
+
+msgid "O'chirish"
+msgstr "Удалить"
+
+msgid "O'qildi"
+msgstr "Прочитано"
+
+msgid "O'qilmagan"
+msgstr "Не прочитано"
+
+msgid "O'qilmagan xabarlar"
+msgstr "Непрочитанные сообщения"
+
+msgid "O'xshash"
+msgstr "Похожие"
+
+msgid "O'xshash mahsulotlar"
+msgstr "Похожие товары"
+
+msgid "Obuna bo'lish"
+msgstr "Подписаться"
+
+msgid "Obuna vaqti"
+msgstr "Дата подписки"
+
+msgid "Obunachilar"
+msgstr "Подписчики"
+
+msgid "Oddiy email/parol hamda Google OAuth 2.0 orqali tezkor avtorizatsiya."
+msgstr "Вход по email/паролю и мгновенная авторизация через Google OAuth 2.0."
+
+msgid "Omborda kam qolgan mahsulotlar"
+msgstr "Товары с низким остатком"
+
+msgid "Omborda mavjud"
+msgstr "В наличии"
+
+msgid "Omborda tugagan"
+msgstr "Нет в наличии"
+
+msgid "Ombordagi soni"
+msgstr "Количество на складе"
+
+msgid "Ommabop"
+msgstr "Популярные"
+
+msgid "Ommabop mahsulotlar"
+msgstr "Популярные товары"
+
+msgid ""
+"Original smartfonlar, noutbuklar, aqlli soatlar va audio gadjetlar. 1 yillik"
+" rasmiy kafolat, 12 oylik muddatli to'lov va tezkor yetkazib berish."
+msgstr ""
+"Оригинальные смартфоны, ноутбуки, смарт-часы и аудио-гаджеты. 1 год "
+"официальной гарантии, рассрочка 12 мес. и быстрая доставка."
+
+msgid "Orqaga"
+msgstr "Назад"
+
+msgid "Oxirgi buyurtmalar"
+msgstr "Последние заказы"
+
+msgid "Parol"
+msgstr "Пароль"
+
+msgid "Parol kamida 4 ta belgidan iborat bo'lishi kerak!"
+msgstr "Пароль должен содержать минимум 4 символа!"
+
+msgid "Parollar bir xil emas!"
+msgstr "Пароли не совпадают!"
+
+msgid "Parolni tasdiqlang"
+msgstr "Подтвердите пароль"
+
+msgid "Premium mahsulotlar"
+msgstr "Премиум товаров"
+
+msgid "Qabul qiluvchi ma'lumotlari"
+msgstr "Данные получателя"
+
+msgid "Qidirish"
+msgstr "Найти"
+
+msgid "Qidiruv"
+msgstr "Поиск"
+
+msgid "Qimmatidan arzoniga"
+msgstr "Сначала дороже"
+
+msgid "Qo'llash"
+msgstr "Применить"
+
+msgid "Qoldiq"
+msgstr "Остаток"
+
+msgid "Qulay muddatli to'lov"
+msgstr "Удобная рассрочка"
+
+msgid "Rasm"
+msgstr "Изображение"
+
+msgid "Rasmiy kafolat"
+msgstr "Официальная гарантия"
+
+msgid "Rasmiy kafolat bilan. Toshkent bo'ylab 2 soatda yetkazamiz."
+msgstr "С официальной гарантией. По Ташкенту доставим за 2 часа."
+
+msgid "Rasmiylashtirish"
+msgstr "Оформление"
+
+msgid "Reyting"
+msgstr "Рейтинг"
+
+msgid "Ro'yxatdan muvaffaqiyatli o'tdingiz!"
+msgstr "Вы успешно зарегистрировались!"
+
+msgid "Ro'yxatdan o'tish"
+msgstr "Регистрация"
+
+msgid "Ro'yxatdan o'tishni yakunlash"
+msgstr "Завершение регистрации"
+
+msgid "Sana"
+msgstr "Дата"
+
+msgid "Saqlash"
+msgstr "Сохранить"
+
+msgid "Saralangan mahsulotlar yo'q"
+msgstr "В избранном пока пусто"
+
+msgid "Saralanganlar"
+msgstr "Избранное"
+
+msgid "Saralanganlardan olib tashlandi"
+msgstr "Удалено из избранного"
+
+msgid "Saralanganlarga qo'shildi"
+msgstr "Добавлено в избранное"
+
+msgid "Saralash"
+msgstr "Сортировка"
+
+msgid "Savat"
+msgstr "Корзина"
+
+msgid "Savat tozalandi"
+msgstr "Корзина очищена"
+
+msgid "Savat yangilandi"
+msgstr "Корзина обновлена"
+
+msgid "Savatga"
+msgstr "В корзину"
+
+msgid "Savatga o'tish"
+msgstr "В корзину"
+
+msgid "Savatga qo'shish"
+msgstr "Добавить в корзину"
+
+msgid "Savatingiz"
+msgstr "Ваша корзина"
+
+msgid "Savatingiz hozircha bo'sh"
+msgstr "Ваша корзина пока пуста"
+
+msgid "Savatni tozalash"
+msgstr "Очистить корзину"
+
+msgid "Savdo"
+msgstr "Продажи"
+
+msgid "Saytni ochish"
+msgstr "Открыть сайт"
+
+msgid "Sevimli mahsulotlar"
+msgstr "Любимые товары"
+
+msgid "Shahar"
+msgstr "Город"
+
+msgid "Sharh"
+msgstr "Отзыв"
+
+msgid "Sharh o'chirildi."
+msgstr "Отзыв удалён."
+
+msgid "Sharh qoldirish"
+msgstr "Оставить отзыв"
+
+msgid "Sharhingiz muvaffaqiyatli qo'shildi!"
+msgstr "Ваш отзыв успешно добавлен!"
+
+msgid "Sharhlar"
+msgstr "Отзывы"
+
+msgid "Sharhni yuborish"
+msgstr "Отправить отзыв"
+
+msgid "ShopFlow haqida"
+msgstr "О магазине ShopFlow"
+
+msgid ""
+"ShopFlow — Django, SQLite, Modeltranslation (UZ/RU/EN), Google OAuth va "
+"maxsus boshqaruv paneli asosida yaratilgan zamonaviy Full-Stack internet-"
+"do'kon platformasi."
+msgstr ""
+"ShopFlow — современная Full-Stack e-commerce платформа на Django, SQLite, "
+"Modeltranslation (UZ/RU/EN), Google OAuth и кастомной админ-панелью."
+
+msgid ""
+"ShopFlow — Toshkentdagi elektronika do'koni. Smartfon, noutbuk, soat, "
+"quloqchin va ular uchun aksessuarlar sotamiz."
+msgstr ""
+"ShopFlow — магазин электроники в Ташкенте. Продаём смартфоны, ноутбуки, "
+"часы, наушники и аксессуары к ним."
+
+msgid "Sizni eshitishga tayyormiz."
+msgstr "Мы готовы вас выслушать."
+
+msgid "Sizning mahsulotlaringiz"
+msgstr "Ваши товары"
+
+msgid "Smartfon, noutbuk, soat va aksessuarlar do'koni."
+msgstr "Магазин смартфонов, ноутбуков, часов и аксессуаров."
+
+msgid "Smartfonlar"
+msgstr "Смартфоны"
+
+msgid "Suratlar mualliflari"
+msgstr "Авторы фотографий"
+
+msgid "Tahrirlash"
+msgstr "Изменить"
+
+msgid "Tanlanganlar"
+msgstr "Подобрано"
+
+msgid "Tarix"
+msgstr "История"
+
+msgid "Tasdiqlash va hisob yaratish"
+msgstr "Подтвердить и создать аккаунт"
+
+msgid "Tavsiya etilgan mahsulotlar"
+msgstr "Рекомендуемые товары"
+
+msgid "Telefon"
+msgstr "Телефон"
+
+msgid "Telefon raqami"
+msgstr "Номер телефона"
+
+msgid "Texnik xususiyatlar"
+msgstr "Характеристики"
+
+msgid "Texnologiyani yanada yaqin va qulay qilamiz"
+msgstr "Делаем технологии ближе и доступнее"
+
+msgid "Tezkor arxitektura"
+msgstr "Быстрая архитектура"
+
+msgid "Tezkor havolalar"
+msgstr "Быстрые ссылки"
+
+msgid "Tezkor yetkazib berish"
+msgstr "Быстрая доставка"
+
+msgid "To'lov usuli"
+msgstr "Способ оплаты"
+
+msgid ""
+"Toshkent bo'ylab 2 soat ichida, viloyatlarga 24 soatda bepul yetkazib "
+"beramiz."
+msgstr "Бесплатная доставка по Ташкенту за 2 часа и по регионам за 24 часа."
+
+msgid "Toshkent bo'ylab yetkazish"
+msgstr "Доставка по Ташкенту"
+
+msgid "Tozalash"
+msgstr "Сбросить"
+
+msgid "Tugagan"
+msgstr "Нет в наличии"
+
+msgid "Tuman, ko‘cha, uy va xonadon raqami"
+msgstr "Район, улица, дом и квартира"
+
+msgid "Tushum"
+msgstr "Выручка"
+
+msgid "Umumiy ko'rinish"
+msgstr "Обзор"
+
+msgid "Username yoki Email"
+msgstr "Username или Email"
+
+msgid "Username yoki elektron pochta orqali hisobingizga kiring."
+msgstr "Войдите по username или email."
+
+msgid "Xabar"
+msgstr "Сообщение"
+
+msgid "Xabar o'chirildi."
+msgstr "Сообщение удалено."
+
+msgid "Xabar yuborish"
+msgstr "Отправить сообщение"
+
+msgid "Xabaringiz yuborildi! Tez orada javob beramiz."
+msgstr "Сообщение отправлено! Мы скоро ответим."
+
+msgid "Xabaringizni yozing..."
+msgstr "Напишите ваше сообщение..."
+
+msgid "Xabarlar"
+msgstr "Сообщения"
+
+msgid "Xaridlar"
+msgstr "Покупки"
+
+msgid "Xaridni davom ettirish"
+msgstr "Продолжить покупки"
+
+msgid "Xaridorga"
+msgstr "Покупателям"
+
+msgid "Xatolik yuz berdi. Qayta urinib ko'ring."
+msgstr "Произошла ошибка. Попробуйте ещё раз."
+
+msgid "Xavfsiz kirish"
+msgstr "Безопасный вход"
+
+msgid "Xush kelibsiz"
+msgstr "С возвращением"
+
+msgid "Xush kelibsiz, %(name)s!"
+msgstr "Добро пожаловать, %(name)s!"
+
+msgid "Yangi"
+msgstr "Новый"
+
+msgid "Yangi avlod texnika do'koni"
+msgstr "Магазин техники нового поколения"
+
+msgid "Yangi buyurtmalar"
+msgstr "Новые заказы"
+
+msgid "Yangi hisob"
+msgstr "Новый аккаунт"
+
+msgid "Yangi hisob oching — 1 daqiqa vaqt oladi."
+msgstr "Создайте аккаунт — это займёт 1 минуту."
+
+msgid "Yangi mahsulot qo'shildi!"
+msgstr "Новый товар добавлен!"
+
+msgid "Yangi mahsulot qo'shish"
+msgstr "Добавить новый товар"
+
+msgid "Yangi mahsulotlar va chegirmalar haqida xat yuboramiz."
+msgstr "Пишем о новинках и скидках."
+
+msgid ""
+"Yangi mahsulotlar va maxsus chegirmalardan birinchi bo'lib xabardor bo'ling."
+msgstr "Узнавайте первыми о новинках и специальных скидках."
+
+msgid "Yangi xarid"
+msgstr "Новая покупка"
+
+msgid "Yangiliklar"
+msgstr "Рассылка"
+
+msgid "Yetkazib berish"
+msgstr "Доставка"
+
+msgid "Yetkazib berish manzili"
+msgstr "Адрес доставки"
+
+msgid "Yetkazildi"
+msgstr "Доставлен"
+
+msgid "Yetkazilganda naqd pul"
+msgstr "Наличными при получении"
+
+msgid "Yo'lda"
+msgstr "В пути"
+
+msgid "Yo'nalishlar"
+msgstr "Направления"
+
+msgid "Yopish"
+msgstr "Закрыть"
+
+msgid ""
+"Yoqqan mahsulotlaringizdagi yurakcha belgisini bosing — ular shu yerda "
+"saqlanadi."
+msgstr "Нажмите на сердечко у понравившихся товаров — они появятся здесь."
+
+msgid "Yorliq"
+msgstr "Бейдж"
+
+msgid "Yuborish"
+msgstr "Отправить"
+
+msgid "Yuqori reyting"
+msgstr "Высокий рейтинг"
+
+msgid ""
+"Zamonaviy odamlar uchun eng so'nggi smartfonlar, noutbuklar va premium "
+"gadjetlar onlayn do'koni."
+msgstr ""
+"Интернет-магазин новейших смартфонов, ноутбуков и премиум-гаджетов для "
+"современных людей."
+
+msgid "Zamonaviy texnika do'koni"
+msgstr "Магазин современной техники"
+
+msgid "Zamonaviy texnikani"
+msgstr "Современную технику"
+
+msgid "dona"
+msgstr "шт."
+
+msgid "iPhone, MacBook..."
+msgstr "iPhone, MacBook..."
+
+msgid "oling"
+msgstr "выбирайте"
+
+msgid "oy"
+msgstr "мес"
+
+msgid "oyga"
+msgstr "мес."
+
+msgid "qulay narxda"
+msgstr "по выгодной цене"
+
+msgid "sharh"
+msgstr "отзывов"
+
+msgid "so'm"
+msgstr "сум"
+
+msgid "soat"
+msgstr "часа"
+
+msgid "ta mahsulot"
+msgstr "товаров"
+
+msgid "ta mahsulot topildi"
+msgstr "товаров найдено"
+
+msgid "til"
+msgstr "языка"
+
+msgid "yoki"
+msgstr "или"
+
+msgid "yuklab olish"
+msgstr "скачать"
+
+msgid "Avval ro'yxatdan o'ting"
+msgstr "Сначала зарегистрируйтесь"
+
+msgid "Buyurtma berishda avtomatik to'ldiriladi."
+msgstr "Подставится автоматически при оформлении заказа."
+
+msgid "Davom etish uchun avval ro'yxatdan o'ting yoki hisobingizga kiring."
+msgstr "Чтобы продолжить, зарегистрируйтесь или войдите в аккаунт."
+
+msgid "Email manzil noto'g'ri."
+msgstr "Неверный адрес почты."
+
+msgid "Google hisobingizga ulangan, shu sabab o'zgarmaydi."
+msgstr "Привязана к аккаунту Google, поэтому не меняется."
+
+msgid "Havola eskirgan yoki noto'g'ri yozilgan bo'lishi mumkin."
+msgstr "Возможно, ссылка устарела или введена с ошибкой."
+
+msgid "Hisobdan chiqish"
+msgstr "Выйти из аккаунта"
+
+msgid "Hisobim bor, kirish"
+msgstr "У меня есть аккаунт, войти"
+
+msgid "Ismingizni kiriting."
+msgstr "Введите имя."
+
+msgid "Joriy parol"
+msgstr "Текущий пароль"
+
+msgid "Joriy parol noto'g'ri."
+msgstr "Текущий пароль неверный."
+
+msgid "Kamaytirish"
+msgstr "Уменьшить"
+
+msgid "Ko'paytirish"
+msgstr "Увеличить"
+
+msgid "Ma'lumotlaringiz saqlandi."
+msgstr "Данные сохранены."
+
+msgid "Parol o'rnatish"
+msgstr "Задать пароль"
+
+msgid "Parol yangilandi."
+msgstr "Пароль обновлён."
+
+msgid "Parolni o'zgartirish"
+msgstr "Сменить пароль"
+
+msgid "Parolni saqlash"
+msgstr "Сохранить пароль"
+
+msgid "Profil"
+msgstr "Профиль"
+
+msgid "Sahifa topilmadi"
+msgstr "Страница не найдена"
+
+msgid "Savatdagi soni"
+msgstr "Количество в корзине"
+
+msgid ""
+"Savatdan foydalanish va buyurtma berish uchun hisob kerak. Bu bir daqiqa ham"
+" olmaydi."
+msgstr "Для корзины и заказов нужен аккаунт. Это займёт меньше минуты."
+
+msgid ""
+"Savatga qo'shish uchun avval ro'yxatdan o'ting yoki hisobingizga kiring."
+msgstr "Чтобы добавить товар в корзину, зарегистрируйтесь или войдите."
+
+msgid "Sevimli"
+msgstr "Избранное"
+
+msgid "Shaxsiy ma'lumotlar"
+msgstr "Личные данные"
+
+msgid "Tanlanmagan"
+msgstr "Не выбран"
+
+msgid "Yangi parol"
+msgstr "Новый пароль"

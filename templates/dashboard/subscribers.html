@@ -1,0 +1,22 @@
+{% extends 'dashboard/base_dashboard.html' %}
+{% load i18n %}
+
+{% block content %}
+<div class="dash-header">
+    <h1>{% trans "Obunachilar" %} ({{ subscribers|length }})</h1>
+    <a href="{% url 'dashboard_subscribers' %}?export=csv" class="btn btn-outline"><svg class="icon"><use href="#i-download"/></svg>CSV {% trans "yuklab olish" %}</a>
+</div>
+
+<div class="dash-card dash-table-wrap">
+    <table class="dash-table">
+        <thead><tr><th>№</th><th>Email</th><th>{% trans "Obuna vaqti" %}</th></tr></thead>
+        <tbody>
+            {% for s in subscribers %}
+            <tr><td>{{ s.id }}</td><td>{{ s.email }}</td><td class="muted">{{ s.created_at|date:"d.m.Y H:i" }}</td></tr>
+            {% empty %}
+            <tr><td colspan="3" class="none">{% trans "Hozircha obunachilar yo'q." %}</td></tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+{% endblock %}

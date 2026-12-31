@@ -1,0 +1,11 @@
+{% load i18n shop_extras %}
+{% with quantity=cart_quantities|get_item:product.id %}
+<div class="cart-control {% if quantity %}in-cart{% endif %} {{ size }}" data-cart-control="{{ product.id }}" data-max="{{ product.stock }}">
+    <button type="button" class="btn btn-primary btn-full {% if size == 'lg' %}btn-lg{% endif %} add-btn" {% if user.is_authenticated %}data-cart-step="add"{% else %}data-login-required{% endif %} {% if product.stock == 0 %}disabled{% endif %}><svg class="icon"><use href="#i-shopping-cart"/></svg><span>{% if size == 'lg' %}{% trans "Savatga qo'shish" %}{% else %}{% trans "Savatga" %}{% endif %}</span></button>
+    <div class="stepper" role="group" aria-label="{% trans 'Savatdagi soni' %}">
+        <button type="button" data-cart-step="dec" aria-label="{% trans 'Kamaytirish' %}"><svg class="icon"><use href="#i-minus"/></svg></button>
+        <span data-quantity aria-live="polite">{{ quantity }}</span>
+        <button type="button" data-cart-step="inc" aria-label="{% trans "Ko'paytirish" %}" {% if quantity >= product.stock %}disabled{% endif %}><svg class="icon"><use href="#i-plus"/></svg></button>
+    </div>
+</div>
+{% endwith %}

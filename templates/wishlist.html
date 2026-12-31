@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% load i18n %}
+
+{% block title %}{% trans "Saralanganlar" %} — ShopFlow{% endblock %}
+
+{% block content %}
+{% if products %}
+<div class="section-head"><h1>{% trans "Saralanganlar" %}</h1></div>
+<div class="product-grid">
+    {% for product in products %}
+        {% include 'partials/product_card.html' %}
+    {% endfor %}
+</div>
+{% else %}
+<div class="empty">
+    <svg class="icon icon-lg"><use href="#i-heart"/></svg>
+    <h2>{% trans "Saralangan mahsulotlar yo'q" %}</h2>
+    <p>{% trans "Yoqqan mahsulotlaringizdagi yurakcha belgisini bosing — ular shu yerda saqlanadi." %}</p>
+    <a href="{% url 'products' %}" class="btn btn-primary">{% trans "Katalogga o'tish" %}</a>
+</div>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,39 @@
+{% extends 'dashboard/base_dashboard.html' %}
+{% load i18n %}
+
+{% block content %}
+<div class="dash-header">
+    <h1>{% trans "Buyurtmalar" %} ({{ orders|length }})</h1>
+    <div class="chip-row">
+        <a href="{% url 'dashboard_orders' %}" class="chip {% if not selected_status %}active{% endif %}">{% trans "Barchasi" %}</a>
+        {% for code, label in status_choices %}<a href="{% url 'dashboard_orders' %}?status={{ code }}" class="chip {% if selected_status == code %}active{% endif %}">{{ label }}</a>{% endfor %}
+    </div>
+</div>
+
+<div class="dash-card dash-table-wrap">
+    <table class="dash-table">
+        <thead><tr><th>№</th><th>{% trans "Mijoz" %}</th><th>{% trans "Mahsulotlar" %}</th><th>{% trans "Jami" %}</th><th>{% trans "Holat" %}</th><th>{% trans "Sana" %}</th></tr></thead>
+        <tbody>
+            {% for o in orders %}
+            <tr>
+                <td>{{ o.id }}</td>
+                <td>{{ o.full_name }}<div class="muted small">{{ o.phone }}<br>{{ o.city }}, {{ o.address }}</div></td>
+                <td>{% for it in o.items.all %}<div>{{ it.product_name }} × {{ it.quantity }}</div>{% endfor %}</td>
+                <td class="nowrap"><strong>{{ o.formatted_total }}</strong></td>
+                <td>
+                    <form method="post" action="{% url 'dashboard_order_status' o.id %}">
+                        {% csrf_token %}
+                        <select name="status" class="form-control" onchange="this.form.submit()" aria-label="{% trans 'Holat' %}">
+                            {% for code, label in status_choices %}<option value="{{ code }}" {% if o.status == code %}selected{% endif %}>{{ label }}</option>{% endfor %}
+                        </select>
+                    </form>
+                </td>
+                <td class="muted nowrap">{{ o.created_at|date:"d.m.Y H:i" }}</td>
+            </tr>
+            {% empty %}
+            <tr><td colspan="6" class="none">{% trans "Buyurtmalar topilmadi" %}</td></tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+{% endblock %}

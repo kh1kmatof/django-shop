@@ -1,0 +1,51 @@
+{% extends 'base.html' %}
+{% load i18n %}
+
+{% block title %}{% trans "Savat" %} — ShopFlow{% endblock %}
+
+{% block content %}
+{% if cart_items %}
+<div class="section-head" data-cart-page>
+    <h1>{% trans "Savatingiz" %}</h1>
+    <form method="post" action="{% url 'cart_clear' %}">{% csrf_token %}<button type="submit" class="text-btn">{% trans "Savatni tozalash" %}</button></form>
+</div>
+<div class="cart-layout">
+    <div>
+        {% for item in cart_items %}
+        <div class="cart-row" data-cart-row="{{ item.product.id }}">
+            <a href="{% url 'product_detail' item.product.id %}" class="cart-img">{% if item.product.image %}<img src="{{ item.product.image.url }}" alt="">{% endif %}</a>
+            <div class="cart-name">
+                <a href="{% url 'product_detail' item.product.id %}" class="name">{{ item.product.name }}</a>
+                <span class="muted small">{{ item.product.formatted_price }} {% trans "so'm" %}</span>
+            </div>
+            {% include 'partials/cart_control.html' with product=item.product size='sm' %}
+            <strong class="cart-sum"><span data-cart-subtotal>{{ item.formatted_subtotal }}</span> {% trans "so'm" %}</strong>
+            <button type="button" class="square-btn cart-remove" data-cart-remove="{{ item.product.id }}" title="{% trans "O'chirish" %}" aria-label="{% trans "O'chirish" %}"><svg class="icon icon-sm"><use href="#i-trash-2"/></svg></button>
+        </div>
+        {% endfor %}
+    </div>
+
+    <aside class="panel sticky">
+        <h2>{% trans "Buyurtma xulosasi" %}</h2>
+        <div class="sum-row"><span class="muted">{% trans "Mahsulotlar soni" %}</span><span><span data-cart-count>{{ cart_count }}</span> {% trans "dona" %}</span></div>
+        <div class="sum-row"><span class="muted">{% trans "Yetkazib berish" %}</span><span>{% trans "Bepul" %}</span></div>
+        <div class="sum-row sum-total"><span>{% trans "Jami" %}</span><span><span data-cart-total>{{ formatted_cart_total }}</span> {% trans "so'm" %}</span></div>
+        <div class="stack">
+            <a href="{% url 'checkout' %}" class="btn btn-primary btn-lg btn-full hide-mobile">{% trans "Buyurtma berish" %}</a>
+            <a href="{% url 'products' %}" class="btn btn-outline btn-full">{% trans "Xaridni davom ettirish" %}</a>
+        </div>
+    </aside>
+</div>
+<div class="action-bar">
+    <div><span class="muted small">{% trans "Jami" %}</span><strong><span data-cart-total>{{ formatted_cart_total }}</span> {% trans "so'm" %}</strong></div>
+    <a href="{% url 'checkout' %}" class="btn btn-primary btn-lg">{% trans "Buyurtma berish" %}</a>
+</div>
+{% else %}
+<div class="empty">
+    <svg class="icon icon-lg"><use href="#i-shopping-cart"/></svg>
+    <h2>{% trans "Savatingiz hozircha bo'sh" %}</h2>
+    <p>{% trans "Katalogdan o'zingizga yoqqan texnikani tanlang va savatga qo'shing." %}</p>
+    <a href="{% url 'products' %}" class="btn btn-primary">{% trans "Katalogni ochish" %}</a>
+</div>
+{% endif %}
+{% endblock %}

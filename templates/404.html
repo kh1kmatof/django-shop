@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% load i18n %}
+
+{% block title %}{% trans "Sahifa topilmadi" %} — ShopFlow{% endblock %}
+
+{% block content %}
+<div class="empty">
+    <svg class="icon icon-lg"><use href="#i-search"/></svg>
+    <h2>{% trans "Sahifa topilmadi" %}</h2>
+    <p>{% trans "Havola eskirgan yoki noto'g'ri yozilgan bo'lishi mumkin." %}</p>
+    <a href="{% url 'home' %}" class="btn btn-primary">{% trans "Asosiy sahifa" %}</a>
+</div>
+{% endblock %}

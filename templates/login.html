@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% load i18n %}
+
+{% block title %}{% trans "Kirish" %} — ShopFlow{% endblock %}
+
+{% block content %}
+<div class="auth-box">
+    {% if next %}<p class="notice"><svg class="icon"><use href="#i-lock"/></svg>{% trans "Davom etish uchun avval ro'yxatdan o'ting yoki hisobingizga kiring." %}</p>{% endif %}
+    <h1>{% trans "Kirish" %}</h1>
+    <p class="subtitle">{% trans "Username yoki elektron pochta orqali hisobingizga kiring." %}</p>
+    <form method="post">
+        {% csrf_token %}
+        {% if next %}<input type="hidden" name="next" value="{{ next }}">{% endif %}
+        <div class="form-group"><label for="email">{% trans "Username yoki Email" %}</label><input type="text" id="email" name="email" autocomplete="username" required></div>
+        <div class="form-group"><label for="password">{% trans "Parol" %}</label><input type="password" id="password" name="password" autocomplete="current-password" required></div>
+        <button type="submit" class="btn btn-primary btn-lg btn-full">{% trans "Kirish" %}</button>
+    </form>
+    <div class="auth-divider">{% trans "yoki" %}</div>
+    {% trans "Google orqali kirish" as google_label %}{% include 'partials/google_button.html' with label=google_label %}
+    <div class="auth-footer">{% trans "Hisobingiz yo'qmi?" %} <a href="{% url 'register' %}{% if next %}?next={{ next|urlencode:"" }}{% endif %}">{% trans "Ro'yxatdan o'tish" %}</a></div>
+</div>
+{% endblock %}

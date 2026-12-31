@@ -1,0 +1,62 @@
+{% extends 'base.html' %}
+{% load i18n %}
+
+{% block title %}{% trans "Buyurtma berish" %} — ShopFlow{% endblock %}
+
+{% block content %}
+<div class="section-head"><h1>{% trans "Buyurtma berish" %}</h1></div>
+
+<div class="cart-layout">
+    <form method="post" class="panel">
+        {% csrf_token %}
+        <h2>{% trans "Qabul qiluvchi ma'lumotlari" %}</h2>
+        <div class="form-row">
+            <div class="form-group">
+                <label for="c-name">{% trans "F.I.O" %} *</label>
+                <input type="text" id="c-name" name="full_name" value="{{ user.get_full_name|default:user.username }}" autocomplete="name" required>
+            </div>
+            <div class="form-group">
+                <label for="c-phone">{% trans "Telefon raqami" %} *</label>
+                <input type="tel" id="c-phone" name="phone" value="{{ profile.phone }}" maxlength="40" placeholder="+998 90 123 45 67" autocomplete="tel" required>
+            </div>
+            <div class="form-group">
+                <label for="c-email">{% trans "Email" %}</label>
+                <input type="email" id="c-email" name="email" value="{{ user.email }}" autocomplete="email">
+            </div>
+            <div class="form-group">
+                <label for="c-city">{% trans "Shahar" %} *</label>
+                <select id="c-city" name="city">
+                    {% for city in cities %}<option value="{{ city }}" {% if city == profile.city %}selected{% endif %}>{{ city }}</option>{% endfor %}
+                </select>
+            </div>
+        </div>
+        <div class="form-group">
+            <label for="c-address">{% trans "Yetkazib berish manzili" %} *</label>
+            <input type="text" id="c-address" name="address" value="{{ profile.address }}" maxlength="255" placeholder="{% trans 'Tuman, ko‘cha, uy va xonadon raqami' %}" autocomplete="street-address" required>
+        </div>
+        <div class="form-group">
+            <label for="c-comment">{% trans "Kuryer uchun izoh" %}</label>
+            <textarea id="c-comment" name="comment" rows="2" placeholder="{% trans 'Masalan: 18:00 dan keyin qo‘ng‘iroq qiling' %}"></textarea>
+        </div>
+
+        <h2 class="detail-sub">{% trans "To'lov usuli" %}</h2>
+        <div class="radio-list">
+            <label><input type="radio" name="payment_method" value="card" checked>{% trans "Karta orqali (Uzcard / Humo / Visa)" %}</label>
+            <label><input type="radio" name="payment_method" value="cash">{% trans "Yetkazilganda naqd pul" %}</label>
+            <label><input type="radio" name="payment_method" value="installment">{% trans "Muddatli to'lov (12 oy)" %}</label>
+        </div>
+        <button type="submit" class="btn btn-primary btn-lg btn-full">{% trans "Buyurtmani tasdiqlash" %}</button>
+    </form>
+
+    <aside class="panel sticky">
+        <h2>{% trans "Sizning mahsulotlaringiz" %}</h2>
+        {% for item in cart_items %}
+        <div class="mini-line">
+            <span>{{ item.product.name }}{% if item.quantity > 1 %} <span class="muted">× {{ item.quantity }}</span>{% endif %}</span>
+            <span class="nowrap">{{ item.formatted_subtotal }}</span>
+        </div>
+        {% endfor %}
+        <div class="sum-row sum-total" style="border:0"><span>{% trans "Jami" %}</span><span>{{ formatted_cart_total }} {% trans "so'm" %}</span></div>
+    </aside>
+</div>
+{% endblock %}

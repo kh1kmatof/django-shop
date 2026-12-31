@@ -1,0 +1,1032 @@
+#
+msgid ""
+msgstr ""
+"Language: en\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "%(email)s yangiliklarga muvaffaqiyatli obuna bo'ldi!"
+msgstr "%(email)s subscribed successfully!"
+
+msgid "%(n)s ta mahsulot"
+msgstr "%(n)s products"
+
+msgid "%(n)s ta mahsulot topildi"
+msgstr "Products found: %(n)s"
+
+msgid "%(name)s o'chirildi."
+msgstr "%(name)s deleted."
+
+msgid "%(name)s savatga qo'shildi"
+msgstr "%(name)s added to cart"
+
+msgid "1 yillik rasmiy kafolat"
+msgstr "1-Year Official Warranty"
+
+msgid ""
+"12 oygacha boshlang'ich to'lovsiz va ortiqcha hujjatlarsiz xarid qiling."
+msgstr "Shop with up to 12-month installments and zero down payment."
+
+msgid "24/7 qo'llab-quvvatlash"
+msgstr "24/7 Support"
+
+msgid "Akkaunt"
+msgstr "Account"
+
+msgid "Aksessuarlar"
+msgstr "Accessories"
+
+msgid "Allaqachon hisobingiz bormi?"
+msgstr "Already have an account?"
+
+msgid "Alohida Admin Panel"
+msgstr "Custom Admin Panel"
+
+msgid "Aloqa"
+msgstr "Contact"
+
+msgid "Amallar"
+msgstr "Actions"
+
+msgid "Aqlli soatlar"
+msgstr "Smartwatches"
+
+msgid "Arzonidan boshlash"
+msgstr "Lowest Price First"
+
+msgid "Arzonidan qimmatiga"
+msgstr "Price: Low to High"
+
+msgid "Asosiy"
+msgstr "Home"
+
+msgid "Asosiy sahifa"
+msgstr "Home"
+
+msgid "Audio"
+msgstr "Audio"
+
+msgid "BOG'LANISH"
+msgstr "GET IN TOUCH"
+
+msgid "Baho"
+msgstr "Rating"
+
+msgid "Bahoyingiz"
+msgstr "Your Rating"
+
+msgid "Barcha brendlar"
+msgstr "All Brands"
+
+msgid "Barcha kategoriyalar"
+msgstr "All Categories"
+
+msgid "Barcha mahsulotlar"
+msgstr "All Products"
+
+msgid "Barcha mahsulotlarni ko'rish"
+msgstr "Show All Products"
+
+msgid ""
+"Barcha qurilmalar IMEI ro'yxatidan o'tgan va rasmiy servis kafolatiga ega."
+msgstr ""
+"All devices are IMEI-registered and backed by official service warranty."
+
+msgid "Barchasi"
+msgstr "All"
+
+msgid "Barchasini ko'rish"
+msgstr "View All"
+
+msgid "Batafsil"
+msgstr "View details"
+
+msgid "Bekor qilindi"
+msgstr "Cancelled"
+
+msgid "Bepul"
+msgstr "Free"
+
+msgid ""
+"Birinchi buyurtmangizni rasmiylashtiring va uni shu sahifada kuzatib boring."
+msgstr "Place your first order and track its status right here."
+
+msgid "Biz haqimizda"
+msgstr "About Us"
+
+msgid "Bog'lanish"
+msgstr "Contact Us"
+
+msgid "Bosh sahifada (ommabop) ko'rsatish"
+msgstr "Feature on homepage"
+
+msgid "Boshqa kalit so'z yoki filtrlarni sinab ko'ring."
+msgstr "Try a different keyword or filter."
+
+msgid "Boshqaruv markazi"
+msgstr "Control Center"
+
+msgid "Boshqaruv paneli"
+msgstr "Admin Dashboard"
+
+msgid "Brend"
+msgstr "Brand"
+
+msgid "Bu email allaqachon ro'yxatdan o'tgan!"
+msgstr "This email is already registered!"
+
+msgid "Buyurtma"
+msgstr "Order"
+
+msgid "Buyurtma #%(id)s holati yangilandi."
+msgstr "Order #%(id)s status updated."
+
+msgid "Buyurtma berish"
+msgstr "Checkout"
+
+msgid "Buyurtma berish uchun avval savatga mahsulot qo'shing."
+msgstr "Please add items to your cart before checkout."
+
+msgid "Buyurtma xulosasi"
+msgstr "Order Summary"
+
+msgid "Buyurtmalar"
+msgstr "Orders"
+
+msgid "Buyurtmalar topilmadi"
+msgstr "No orders found"
+
+msgid "Buyurtmalarim"
+msgstr "My Orders"
+
+msgid "Buyurtmangiz #%(id)s qabul qilindi! Tez orada operatorimiz bog'lanadi."
+msgstr "Order #%(id)s received! Our operator will contact you shortly."
+
+msgid "Buyurtmani rasmiylashtirish"
+msgstr "Proceed to Checkout"
+
+msgid "Buyurtmani tasdiqlash"
+msgstr "Confirm Order"
+
+msgid "Chegirmadagi mahsulotlar"
+msgstr "Deals & Discounts"
+
+msgid "Chiqish"
+msgstr "Log out"
+
+msgid "Dan"
+msgstr "Min"
+
+msgid "Dashboard"
+msgstr "Dashboard"
+
+msgid "Django ORM, jonli AJAX savat, tezkor qidiruv va moslashuvchan dizayn."
+msgstr "Django ORM, live AJAX cart, instant search, and responsive UI."
+
+msgid "Do'kon egasi uchun maxsus /dashboard/ boshqaruv va statistika markazi."
+msgstr "Dedicated /dashboard/ analytics and store management center."
+
+msgid "Elektron pochta"
+msgstr "Email Address"
+
+msgid "Email"
+msgstr "Email"
+
+msgid "Email manzilingiz..."
+msgstr "Your email..."
+
+msgid "Eng yangi"
+msgstr "Newest"
+
+msgid "Eski narxi"
+msgstr "Old Price"
+
+msgid "F.I.O"
+msgstr "Full Name"
+
+msgid "Familiya"
+msgstr "Last Name"
+
+msgid "Faollik"
+msgstr "Activity"
+
+msgid "Faqat omborda borlar"
+msgstr "In stock only"
+
+msgid "Fikringiz"
+msgstr "Your Comment"
+
+msgid "Fikrlar"
+msgstr "Feedback"
+
+msgid "Filtrlar"
+msgstr "Filters"
+
+msgid "Gacha"
+msgstr "Max"
+
+msgid "Google orqali davom etish"
+msgstr "Continue with Google"
+
+msgid "Google orqali kirish"
+msgstr "Sign in with Google"
+
+msgid "Haqiqatan ham o'chirmoqchimisiz?"
+msgstr "Delete this item?"
+
+msgid ""
+"Har bir qurilma rasmiy kafolat bilan beriladi. Buyurtmani kuryer yetkazadi, "
+"to'lovni karta, naqd pul yoki 12 oyga bo'lib amalga oshirish mumkin."
+msgstr ""
+"Every device comes with an official warranty. A courier delivers your order,"
+" and you can pay by card, in cash or over 12 months."
+
+msgid "Hisob yaratish"
+msgstr "Create Account"
+
+msgid "Hisobdan chiqdingiz."
+msgstr "You have been logged out."
+
+msgid "Hisobingiz yo'qmi?"
+msgstr "Don't have an account?"
+
+msgid "Holat"
+msgstr "Status"
+
+msgid "Hozir katalogda %(brands)s ta brendning %(products)s ta mahsuloti bor."
+msgstr ""
+"The catalogue currently has %(products)s products from %(brands)s brands."
+
+msgid "Hozir olish"
+msgstr "Buy Now"
+
+msgid "Hozir sotib olish"
+msgstr "Buy Now"
+
+msgid "Hozircha buyurtmalar yo'q"
+msgstr "No Orders Yet"
+
+msgid "Hozircha faollik qayd etilmagan."
+msgstr "No activity logged yet."
+
+msgid "Hozircha mahsulotlar yo'q."
+msgstr "No products yet."
+
+msgid "Hozircha obunachilar yo'q."
+msgstr "No subscribers yet."
+
+msgid "Hozircha sharhlar yo'q."
+msgstr "No reviews yet."
+
+msgid "Hozircha sharhlar yo'q. Birinchi bo'lib fikr qoldiring!"
+msgstr "No reviews yet. Be the first to review!"
+
+msgid "Hozircha xabarlar yo'q."
+msgstr "No messages yet."
+
+msgid "Iltimos, barcha majburiy maydonlarni to'ldiring."
+msgstr "Please fill in all required fields."
+
+msgid "Iltimos, ism, telefon va manzilni to'ldiring."
+msgstr "Please fill in your name, phone, and address."
+
+msgid ""
+"Interfeys hamda bazadagi barcha mahsulotlar O'zbek, Rus va Ingliz tillarida."
+msgstr "Both UI and database products fully translated in UZ, RU, and EN."
+
+msgid "Ism"
+msgstr "First Name"
+
+msgid "Ismingiz"
+msgstr "Your Name"
+
+msgid "Ismingiz va sharh matnini kiriting."
+msgstr "Please enter your name and review."
+
+msgid "Jami"
+msgstr "Total"
+
+msgid "Jarayonda"
+msgstr "Processing"
+
+msgid "Javob berish vaqti odatda 1 ish kuni ichida."
+msgstr "We usually reply within 1 business day."
+
+msgid "Karta orqali (Uzcard / Humo / Visa)"
+msgstr "Card (Uzcard / Humo / Visa)"
+
+msgid "Katalog"
+msgstr "Catalog"
+
+msgid "Katalogdan o'zingizga yoqqan texnikani tanlang va savatga qo'shing."
+msgstr "Browse the catalog and add your favorite tech to the cart."
+
+msgid "Katalogga o'tish"
+msgstr "Explore Catalog"
+
+msgid "Katalogni ko'rish"
+msgstr "Browse Catalog"
+
+msgid "Katalogni ochish"
+msgstr "Open Catalog"
+
+msgid "Kategoriya"
+msgstr "Category"
+
+msgid "Kategoriyalar"
+msgstr "Categories"
+
+msgid "Kirish"
+msgstr "Log in"
+
+msgid "Kirish sahifasiga qaytish"
+msgstr "Back to Login"
+
+msgid "Ko'p tilli tizim"
+msgstr "Multilingual Engine"
+
+msgid "Kod"
+msgstr "Code"
+
+msgid "Kontaktlar"
+msgstr "Contacts"
+
+msgid "Kuryer uchun izoh"
+msgstr "Delivery Note"
+
+msgid "Login/Email yoki parol noto'g'ri!"
+msgstr "Invalid login/email or password!"
+
+msgid "Ma'lumotlaringizni tekshiring yoki tahrirlang va tasdiqlang."
+msgstr "Review or edit your details and confirm."
+
+msgid "Mahsulot"
+msgstr "Product"
+
+msgid "Mahsulot haqida savol"
+msgstr "Question about a product"
+
+msgid "Mahsulot haqida taassurotingiz..."
+msgstr "Share your experience..."
+
+msgid "Mahsulot ma'lumotlari yangilandi!"
+msgstr "Product updated!"
+
+msgid "Mahsulot nomi..."
+msgstr "Product name..."
+
+msgid "Mahsulot omborda tugagan"
+msgstr "Product is out of stock"
+
+msgid "Mahsulot qidirish..."
+msgstr "Search products..."
+
+msgid "Mahsulot qo'shish"
+msgstr "Add Product"
+
+msgid "Mahsulot savatdan o'chirildi"
+msgstr "Item removed from cart"
+
+msgid "Mahsulot topilmadi"
+msgstr "No Products Found"
+
+msgid ""
+"Mahsulot, buyurtma yoki hamkorlik bo'yicha savolingiz bo'lsa, qo'ng'iroq "
+"qiling yoki yozing."
+msgstr ""
+"Call or write to us with any question about a product, an order or a "
+"partnership."
+
+msgid "Mahsulotlar"
+msgstr "Products"
+
+msgid "Mahsulotlar soni"
+msgstr "Items Count"
+
+msgid ""
+"Mahsulotlar, buyurtma yoki hamkorlik bo'yicha savolingiz bo'lsa formani "
+"to'ldiring — xabaringiz to'g'ridan-to'g'ri boshqaruv paneliga tushadi."
+msgstr ""
+"Have questions about products, orders, or partnership? Fill out the form and"
+" your message goes straight to our dashboard."
+
+msgid ""
+"Mahsulotlar, buyurtmalar, xabarlar va obunachilarni bitta joydan boshqaring."
+msgstr "Manage products, orders, messages, and subscribers in one place."
+
+msgid "Mahsulotlarni ko'rish"
+msgstr "Browse Products"
+
+msgid "Mahsulotni tahrirlash"
+msgstr "Edit Product"
+
+msgid "Manzil"
+msgstr "Address"
+
+msgid "Marketing"
+msgstr "Marketing"
+
+msgid "Masalan: 18:00 dan keyin qo‘ng‘iroq qiling"
+msgstr "E.g., please call after 6 PM"
+
+msgid "Mavjud"
+msgstr "In stock"
+
+msgid "Mavzu"
+msgstr "Subject"
+
+msgid "Mavzuni almashtirish"
+msgstr "Toggle theme"
+
+msgid "Maxsus taklif"
+msgstr "Special Offers"
+
+msgid "Mening buyurtmalarim"
+msgstr "My Orders"
+
+msgid "Menyu"
+msgstr "Menu"
+
+msgid "Mijoz"
+msgstr "Customer"
+
+msgid "Mijozlar bahosi"
+msgstr "Customer Rating"
+
+msgid "Mijozlar sharhlari"
+msgstr "Customer Reviews"
+
+msgid "Muallif"
+msgstr "Author"
+
+msgid "Muddatli to'lov"
+msgstr "Installment"
+
+msgid "Muddatli to'lov (12 oy)"
+msgstr "Installment (12 months)"
+
+msgid ""
+"Mutaxassislarimiz sizga eng mos texnikani tanlashda har doim yordam beradi."
+msgstr "Our specialists are always ready to help you choose the right tech."
+
+msgid "Muvaffaqiyatli buyurtmalar"
+msgstr "Completed Orders"
+
+msgid "Narx oralig'i (so'm)"
+msgstr "Price Range (UZS)"
+
+msgid "Narxi"
+msgstr "Price"
+
+msgid "Noutbuklar"
+msgstr "Laptops"
+
+msgid "O'chirish"
+msgstr "Remove"
+
+msgid "O'qildi"
+msgstr "Mark Read"
+
+msgid "O'qilmagan"
+msgstr "Mark Unread"
+
+msgid "O'qilmagan xabarlar"
+msgstr "Unread Messages"
+
+msgid "O'xshash"
+msgstr "Similar"
+
+msgid "O'xshash mahsulotlar"
+msgstr "Related Products"
+
+msgid "Obuna bo'lish"
+msgstr "Subscribe"
+
+msgid "Obuna vaqti"
+msgstr "Subscribed At"
+
+msgid "Obunachilar"
+msgstr "Subscribers"
+
+msgid "Oddiy email/parol hamda Google OAuth 2.0 orqali tezkor avtorizatsiya."
+msgstr "Email/password login plus instant Google OAuth 2.0 sign-in."
+
+msgid "Omborda kam qolgan mahsulotlar"
+msgstr "Low Stock Products"
+
+msgid "Omborda mavjud"
+msgstr "In Stock"
+
+msgid "Omborda tugagan"
+msgstr "Out of Stock"
+
+msgid "Ombordagi soni"
+msgstr "Stock Quantity"
+
+msgid "Ommabop"
+msgstr "Popular"
+
+msgid "Ommabop mahsulotlar"
+msgstr "Popular products"
+
+msgid ""
+"Original smartfonlar, noutbuklar, aqlli soatlar va audio gadjetlar. 1 yillik"
+" rasmiy kafolat, 12 oylik muddatli to'lov va tezkor yetkazib berish."
+msgstr ""
+"Original smartphones, laptops, smartwatches, and audio gear. 1-year official"
+" warranty, 12-month installments, and fast delivery."
+
+msgid "Orqaga"
+msgstr "Back"
+
+msgid "Oxirgi buyurtmalar"
+msgstr "Recent Orders"
+
+msgid "Parol"
+msgstr "Password"
+
+msgid "Parol kamida 4 ta belgidan iborat bo'lishi kerak!"
+msgstr "Password must be at least 4 characters!"
+
+msgid "Parollar bir xil emas!"
+msgstr "Passwords do not match!"
+
+msgid "Parolni tasdiqlang"
+msgstr "Confirm Password"
+
+msgid "Premium mahsulotlar"
+msgstr "Premium Products"
+
+msgid "Qabul qiluvchi ma'lumotlari"
+msgstr "Recipient Details"
+
+msgid "Qidirish"
+msgstr "Search"
+
+msgid "Qidiruv"
+msgstr "Search"
+
+msgid "Qimmatidan arzoniga"
+msgstr "Price: High to Low"
+
+msgid "Qo'llash"
+msgstr "Apply"
+
+msgid "Qoldiq"
+msgstr "Stock"
+
+msgid "Qulay muddatli to'lov"
+msgstr "Flexible Installments"
+
+msgid "Rasm"
+msgstr "Image"
+
+msgid "Rasmiy kafolat"
+msgstr "Official Warranty"
+
+msgid "Rasmiy kafolat bilan. Toshkent bo'ylab 2 soatda yetkazamiz."
+msgstr "With an official warranty. Delivered in Tashkent within 2 hours."
+
+msgid "Rasmiylashtirish"
+msgstr "Checkout"
+
+msgid "Reyting"
+msgstr "Rating"
+
+msgid "Ro'yxatdan muvaffaqiyatli o'tdingiz!"
+msgstr "Registration successful!"
+
+msgid "Ro'yxatdan o'tish"
+msgstr "Sign up"
+
+msgid "Ro'yxatdan o'tishni yakunlash"
+msgstr "Complete Registration"
+
+msgid "Sana"
+msgstr "Date"
+
+msgid "Saqlash"
+msgstr "Save"
+
+msgid "Saralangan mahsulotlar yo'q"
+msgstr "No Saved Items"
+
+msgid "Saralanganlar"
+msgstr "Wishlist"
+
+msgid "Saralanganlardan olib tashlandi"
+msgstr "Removed from wishlist"
+
+msgid "Saralanganlarga qo'shildi"
+msgstr "Added to wishlist"
+
+msgid "Saralash"
+msgstr "Sort By"
+
+msgid "Savat"
+msgstr "Cart"
+
+msgid "Savat tozalandi"
+msgstr "Cart cleared"
+
+msgid "Savat yangilandi"
+msgstr "Cart updated"
+
+msgid "Savatga"
+msgstr "Add to Cart"
+
+msgid "Savatga o'tish"
+msgstr "View Cart"
+
+msgid "Savatga qo'shish"
+msgstr "Add to Cart"
+
+msgid "Savatingiz"
+msgstr "Your Cart"
+
+msgid "Savatingiz hozircha bo'sh"
+msgstr "Your cart is currently empty"
+
+msgid "Savatni tozalash"
+msgstr "Clear Cart"
+
+msgid "Savdo"
+msgstr "Sales"
+
+msgid "Saytni ochish"
+msgstr "Open Storefront"
+
+msgid "Sevimli mahsulotlar"
+msgstr "Saved Items"
+
+msgid "Shahar"
+msgstr "City"
+
+msgid "Sharh"
+msgstr "Review"
+
+msgid "Sharh o'chirildi."
+msgstr "Review deleted."
+
+msgid "Sharh qoldirish"
+msgstr "Write a Review"
+
+msgid "Sharhingiz muvaffaqiyatli qo'shildi!"
+msgstr "Your review has been added!"
+
+msgid "Sharhlar"
+msgstr "Reviews"
+
+msgid "Sharhni yuborish"
+msgstr "Submit Review"
+
+msgid "ShopFlow haqida"
+msgstr "About ShopFlow"
+
+msgid ""
+"ShopFlow — Django, SQLite, Modeltranslation (UZ/RU/EN), Google OAuth va "
+"maxsus boshqaruv paneli asosida yaratilgan zamonaviy Full-Stack internet-"
+"do'kon platformasi."
+msgstr ""
+"ShopFlow is a modern Full-Stack e-commerce platform built with Django, "
+"SQLite, Modeltranslation (UZ/RU/EN), Google OAuth, and a custom admin "
+"dashboard."
+
+msgid ""
+"ShopFlow — Toshkentdagi elektronika do'koni. Smartfon, noutbuk, soat, "
+"quloqchin va ular uchun aksessuarlar sotamiz."
+msgstr ""
+"ShopFlow is an electronics store in Tashkent. We sell smartphones, laptops, "
+"watches, headphones and accessories."
+
+msgid "Sizni eshitishga tayyormiz."
+msgstr "We're here to help."
+
+msgid "Sizning mahsulotlaringiz"
+msgstr "Your Items"
+
+msgid "Smartfon, noutbuk, soat va aksessuarlar do'koni."
+msgstr "Smartphones, laptops, watches and accessories."
+
+msgid "Smartfonlar"
+msgstr "Smartphones"
+
+msgid "Suratlar mualliflari"
+msgstr "Photo credits"
+
+msgid "Tahrirlash"
+msgstr "Edit"
+
+msgid "Tanlanganlar"
+msgstr "Featured"
+
+msgid "Tarix"
+msgstr "History"
+
+msgid "Tasdiqlash va hisob yaratish"
+msgstr "Confirm & Create Account"
+
+msgid "Tavsiya etilgan mahsulotlar"
+msgstr "Featured Products"
+
+msgid "Telefon"
+msgstr "Phone"
+
+msgid "Telefon raqami"
+msgstr "Phone Number"
+
+msgid "Texnik xususiyatlar"
+msgstr "Specifications"
+
+msgid "Texnologiyani yanada yaqin va qulay qilamiz"
+msgstr "Bringing Modern Tech Closer to You"
+
+msgid "Tezkor arxitektura"
+msgstr "Fast Architecture"
+
+msgid "Tezkor havolalar"
+msgstr "Quick Links"
+
+msgid "Tezkor yetkazib berish"
+msgstr "Fast Delivery"
+
+msgid "To'lov usuli"
+msgstr "Payment Method"
+
+msgid ""
+"Toshkent bo'ylab 2 soat ichida, viloyatlarga 24 soatda bepul yetkazib "
+"beramiz."
+msgstr "Free 2-hour delivery across Tashkent and 24-hour delivery nationwide."
+
+msgid "Toshkent bo'ylab yetkazish"
+msgstr "Tashkent Delivery"
+
+msgid "Tozalash"
+msgstr "Reset"
+
+msgid "Tugagan"
+msgstr "Out of stock"
+
+msgid "Tuman, ko‘cha, uy va xonadon raqami"
+msgstr "District, street, apartment"
+
+msgid "Tushum"
+msgstr "Revenue"
+
+msgid "Umumiy ko'rinish"
+msgstr "Overview"
+
+msgid "Username yoki Email"
+msgstr "Username or Email"
+
+msgid "Username yoki elektron pochta orqali hisobingizga kiring."
+msgstr "Sign in with your username or email."
+
+msgid "Xabar"
+msgstr "Message"
+
+msgid "Xabar o'chirildi."
+msgstr "Message deleted."
+
+msgid "Xabar yuborish"
+msgstr "Send Message"
+
+msgid "Xabaringiz yuborildi! Tez orada javob beramiz."
+msgstr "Message sent! We will get back to you soon."
+
+msgid "Xabaringizni yozing..."
+msgstr "Write your message..."
+
+msgid "Xabarlar"
+msgstr "Messages"
+
+msgid "Xaridlar"
+msgstr "Shopping"
+
+msgid "Xaridni davom ettirish"
+msgstr "Continue Shopping"
+
+msgid "Xaridorga"
+msgstr "Shopping"
+
+msgid "Xatolik yuz berdi. Qayta urinib ko'ring."
+msgstr "Something went wrong. Please try again."
+
+msgid "Xavfsiz kirish"
+msgstr "Secure Auth"
+
+msgid "Xush kelibsiz"
+msgstr "Welcome Back"
+
+msgid "Xush kelibsiz, %(name)s!"
+msgstr "Welcome back, %(name)s!"
+
+msgid "Yangi"
+msgstr "New"
+
+msgid "Yangi avlod texnika do'koni"
+msgstr "Next-Gen Tech Store"
+
+msgid "Yangi buyurtmalar"
+msgstr "New Orders"
+
+msgid "Yangi hisob"
+msgstr "New Account"
+
+msgid "Yangi hisob oching — 1 daqiqa vaqt oladi."
+msgstr "Create an account in under a minute."
+
+msgid "Yangi mahsulot qo'shildi!"
+msgstr "New product added!"
+
+msgid "Yangi mahsulot qo'shish"
+msgstr "Add New Product"
+
+msgid "Yangi mahsulotlar va chegirmalar haqida xat yuboramiz."
+msgstr "We email about new products and discounts."
+
+msgid ""
+"Yangi mahsulotlar va maxsus chegirmalardan birinchi bo'lib xabardor bo'ling."
+msgstr "Be the first to know about new arrivals and special discounts."
+
+msgid "Yangi xarid"
+msgstr "Shop More"
+
+msgid "Yangiliklar"
+msgstr "Newsletter"
+
+msgid "Yetkazib berish"
+msgstr "Delivery"
+
+msgid "Yetkazib berish manzili"
+msgstr "Delivery Address"
+
+msgid "Yetkazildi"
+msgstr "Delivered"
+
+msgid "Yetkazilganda naqd pul"
+msgstr "Cash on Delivery"
+
+msgid "Yo'lda"
+msgstr "Shipped"
+
+msgid "Yo'nalishlar"
+msgstr "Collections"
+
+msgid "Yopish"
+msgstr "Close"
+
+msgid ""
+"Yoqqan mahsulotlaringizdagi yurakcha belgisini bosing — ular shu yerda "
+"saqlanadi."
+msgstr "Tap the heart icon on products you like to save them here."
+
+msgid "Yorliq"
+msgstr "Badge"
+
+msgid "Yuborish"
+msgstr "Subscribe"
+
+msgid "Yuqori reyting"
+msgstr "Highest Rated"
+
+msgid ""
+"Zamonaviy odamlar uchun eng so'nggi smartfonlar, noutbuklar va premium "
+"gadjetlar onlayn do'koni."
+msgstr ""
+"Online store for the latest smartphones, laptops, and premium gadgets for "
+"modern people."
+
+msgid "Zamonaviy texnika do'koni"
+msgstr "Modern Tech Store"
+
+msgid "Zamonaviy texnikani"
+msgstr "Get Modern Tech"
+
+msgid "dona"
+msgstr "pcs"
+
+msgid "iPhone, MacBook..."
+msgstr "iPhone, MacBook..."
+
+msgid "oling"
+msgstr "Today"
+
+msgid "oy"
+msgstr "mo"
+
+msgid "oyga"
+msgstr "months"
+
+msgid "qulay narxda"
+msgstr "at Great Prices"
+
+msgid "sharh"
+msgstr "reviews"
+
+msgid "so'm"
+msgstr "UZS"
+
+msgid "soat"
+msgstr "hours"
+
+msgid "ta mahsulot"
+msgstr "items"
+
+msgid "ta mahsulot topildi"
+msgstr "products found"
+
+msgid "til"
+msgstr "languages"
+
+msgid "yoki"
+msgstr "or"
+
+msgid "yuklab olish"
+msgstr "Export"
+
+msgid "Avval ro'yxatdan o'ting"
+msgstr "Create an account first"
+
+msgid "Buyurtma berishda avtomatik to'ldiriladi."
+msgstr "Filled in for you at checkout."
+
+msgid "Davom etish uchun avval ro'yxatdan o'ting yoki hisobingizga kiring."
+msgstr "To continue, create an account or sign in."
+
+msgid "Email manzil noto'g'ri."
+msgstr "That email address is not valid."
+
+msgid "Google hisobingizga ulangan, shu sabab o'zgarmaydi."
+msgstr "Linked to your Google account, so it can't be changed."
+
+msgid "Havola eskirgan yoki noto'g'ri yozilgan bo'lishi mumkin."
+msgstr "The link may be out of date or mistyped."
+
+msgid "Hisobdan chiqish"
+msgstr "Sign out"
+
+msgid "Hisobim bor, kirish"
+msgstr "I have an account, sign in"
+
+msgid "Ismingizni kiriting."
+msgstr "Enter your name."
+
+msgid "Joriy parol"
+msgstr "Current password"
+
+msgid "Joriy parol noto'g'ri."
+msgstr "The current password is wrong."
+
+msgid "Kamaytirish"
+msgstr "Decrease"
+
+msgid "Ko'paytirish"
+msgstr "Increase"
+
+msgid "Ma'lumotlaringiz saqlandi."
+msgstr "Your details are saved."
+
+msgid "Parol o'rnatish"
+msgstr "Set a password"
+
+msgid "Parol yangilandi."
+msgstr "Password updated."
+
+msgid "Parolni o'zgartirish"
+msgstr "Change password"
+
+msgid "Parolni saqlash"
+msgstr "Save password"
+
+msgid "Profil"
+msgstr "Profile"
+
+msgid "Sahifa topilmadi"
+msgstr "Page not found"
+
+msgid "Savatdagi soni"
+msgstr "Quantity in cart"
+
+msgid ""
+"Savatdan foydalanish va buyurtma berish uchun hisob kerak. Bu bir daqiqa ham"
+" olmaydi."
+msgstr ""
+"You need an account to use the cart and place orders. It takes less than a "
+"minute."
+
+msgid ""
+"Savatga qo'shish uchun avval ro'yxatdan o'ting yoki hisobingizga kiring."
+msgstr "To add items to the cart, create an account or sign in."
+
+msgid "Sevimli"
+msgstr "Saved"
+
+msgid "Shaxsiy ma'lumotlar"
+msgstr "Personal details"
+
+msgid "Tanlanmagan"
+msgstr "Not selected"
+
+msgid "Yangi parol"
+msgstr "New password"

@@ -1,0 +1,23 @@
+{% extends 'dashboard/base_dashboard.html' %}
+{% load i18n %}
+
+{% block content %}
+<div class="dash-header"><h1>{% trans "Xabarlar" %} ({{ contact_messages|length }})</h1></div>
+
+{% for m in contact_messages %}
+<div class="dash-card {% if not m.is_read %}unread{% endif %}">
+    <div class="dash-card-head">
+        <div><strong>{{ m.name }}</strong> <a href="mailto:{{ m.email }}" class="link small">{{ m.email }}</a></div>
+        <div class="row-actions">
+            <span class="muted small">{{ m.created_at|date:"d.m.Y H:i" }}</span>
+            <form method="post" action="{% url 'dashboard_message_toggle' m.id %}">{% csrf_token %}<button type="submit" class="btn btn-outline btn-sm">{% if m.is_read %}{% trans "O'qilmagan" %}{% else %}{% trans "O'qildi" %}{% endif %}</button></form>
+            <form method="post" action="{% url 'dashboard_message_delete' m.id %}" data-confirm="{% trans "Haqiqatan ham o'chirmoqchimisiz?" %}">{% csrf_token %}<button type="submit" class="square-btn" aria-label="{% trans "O'chirish" %}"><svg class="icon icon-sm"><use href="#i-trash-2"/></svg></button></form>
+        </div>
+    </div>
+    {% if m.subject %}<div><strong>{{ m.subject }}</strong></div>{% endif %}
+    <p>{{ m.message|linebreaksbr }}</p>
+</div>
+{% empty %}
+<div class="empty"><svg class="icon icon-lg"><use href="#i-message-square"/></svg><p>{% trans "Hozircha xabarlar yo'q." %}</p></div>
+{% endfor %}
+{% endblock %}

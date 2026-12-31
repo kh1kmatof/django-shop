@@ -1,0 +1,40 @@
+{% extends 'base.html' %}
+{% load i18n %}
+
+{% block title %}{% trans "Buyurtmalarim" %} — ShopFlow{% endblock %}
+
+{% block content %}
+{% if orders %}
+<div class="section-head"><h1>{% trans "Mening buyurtmalarim" %}</h1></div>
+{% for order in orders %}
+<article class="order">
+    <div class="order-head">
+        <strong>{% trans "Buyurtma" %} №{{ order.id }}</strong>
+        <span class="muted small">{{ order.created_at|date:"d.m.Y H:i" }}</span>
+        <span class="status-pill status-{{ order.status }}">{{ order.get_status_display }}</span>
+        <span class="total">{{ order.formatted_total }} {% trans "so'm" %}</span>
+    </div>
+    <div class="order-body">
+        {% for item in order.items.all %}
+        <div class="mini-line">
+            <span>{% if item.product %}<a href="{% url 'product_detail' item.product.id %}" class="link">{{ item.product_name }}</a>{% else %}{{ item.product_name }}{% endif %} <span class="muted">× {{ item.quantity }}</span></span>
+            <span class="nowrap">{{ item.formatted_subtotal }} {% trans "so'm" %}</span>
+        </div>
+        {% endfor %}
+    </div>
+    <div class="order-foot">
+        <span><svg class="icon icon-sm"><use href="#i-user"/></svg>{{ order.full_name }}, {{ order.phone }}</span>
+        <span><svg class="icon icon-sm"><use href="#i-map-pin"/></svg>{{ order.city }}, {{ order.address }}</span>
+        <span><svg class="icon icon-sm"><use href="#i-credit-card"/></svg>{{ order.get_payment_method_display }}</span>
+    </div>
+</article>
+{% endfor %}
+{% else %}
+<div class="empty">
+    <svg class="icon icon-lg"><use href="#i-package"/></svg>
+    <h2>{% trans "Hozircha buyurtmalar yo'q" %}</h2>
+    <p>{% trans "Birinchi buyurtmangizni rasmiylashtiring va uni shu sahifada kuzatib boring." %}</p>
+    <a href="{% url 'products' %}" class="btn btn-primary">{% trans "Mahsulotlarni ko'rish" %}</a>
+</div>
+{% endif %}
+{% endblock %}

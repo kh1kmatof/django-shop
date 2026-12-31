@@ -1,0 +1,118 @@
+{% extends 'base.html' %}
+{% load i18n %}
+
+{% block title %}{{ product.name }} — ShopFlow{% endblock %}
+
+{% block content %}
+<nav class="breadcrumb">
+    <a href="{% url 'home' %}">{% trans "Asosiy" %}</a><svg class="icon icon-sm"><use href="#i-chevron-right"/></svg>
+    <a href="{% url 'products' %}?category={{ product.category }}">{{ product.get_category_display }}</a><svg class="icon icon-sm"><use href="#i-chevron-right"/></svg>
+    <span>{{ product.name }}</span>
+</nav>
+
+<section class="detail">
+    <div class="detail-media">
+        <div class="card-badges">
+            {% if product.discount_percent %}<span class="tag tag-sale">−{{ product.discount_percent }}%</span>{% endif %}
+            {% if product.badge %}<span class="tag">{{ product.badge }}</span>{% endif %}
+        </div>
+        <button type="button" class="wish-btn {% if product.id in wishlist_ids %}liked{% endif %}" data-wish-toggle="{{ product.id }}" title="{% trans 'Saralanganlar' %}" aria-label="{% trans 'Saralanganlar' %}"><svg class="icon"><use href="#i-heart"/></svg></button>
+        {% if product.image %}<img src="{{ product.image.url }}" alt="{{ product.name }}">{% else %}<span class="no-image"><svg class="icon icon-lg"><use href="#i-package"/></svg></span>{% endif %}
+    </div>
+
+    <div>
+        <h1>{{ product.name }}</h1>
+        <div class="detail-meta">
+            <a href="#reviews" class="rating"><svg class="icon icon-sm icon-star"><use href="#i-star"/></svg>{{ product.rating }} · {{ reviews|length }} {% trans "sharh" %}</a>
+            {% if product.brand %}<a href="{% url 'products' %}?brand={{ product.brand|urlencode }}" class="link">{{ product.brand }}</a>{% endif %}
+            <span>{% trans "Kod" %}: {{ product.id|stringformat:"06d" }}</span>
+        </div>
+
+        <div class="buy-box">
+            <div class="card-price {% if product.discount_percent %}has-sale{% endif %}">
+                <span class="price-now">{{ product.formatted_price }} {% trans "so'm" %}</span>
+                {% if product.formatted_old_price %}<span class="price-old">{{ product.formatted_old_price }} {% trans "so'm" %}</span>{% endif %}
+            </div>
+            <p class="installment">{% trans "Muddatli to'lov" %}: {{ product.monthly_price }} {% trans "so'm" %} × 12 {% trans "oy" %}</p>
+
+            <div class="buy-row">
+                {% include 'partials/cart_control.html' with size='lg' %}
+                <a href="{% url 'cart' %}" class="btn btn-outline btn-lg go-cart">{% trans "Savatga o'tish" %}</a>
+            </div>
+            <form method="post" action="{% url 'cart_add' product.id %}">
+                {% csrf_token %}
+                <input type="hidden" name="buy_now" value="1">
+                <button type="submit" class="btn btn-outline btn-lg btn-full" {% if not user.is_authenticated %}data-login-required{% endif %} {% if product.stock == 0 %}disabled{% endif %}>{% trans "Hozir sotib olish" %}</button>
+            </form>
+            <p class="small" style="margin-top:14px">
+                {% if product.stock > 0 %}<span class="in-stock">{% trans "Omborda mavjud" %}: {{ product.stock }} {% trans "dona" %}</span>{% else %}<span class="out-stock">{% trans "Omborda tugagan" %}</span>{% endif %}
+            </p>
+        </div>
+
+        <p>{{ product.description }}</p>
+
+        {% if product.specs_list %}
+        <h2 class="detail-sub">{% trans "Texnik xususiyatlar" %}</h2>
+        <table class="specs-table">
+            {% for k, v in product.specs_list %}<tr><td>{{ k }}</td><td>{{ v }}</td></tr>{% endfor %}
+        </table>
+        {% endif %}
+    </div>
+</section>
+
+<div class="action-bar">
+    <div><strong>{{ product.formatted_price }} {% trans "so'm" %}</strong><span class="muted small">{{ product.monthly_price }} × 12 {% trans "oy" %}</span></div>
+    {% include 'partials/cart_control.html' with size='lg' %}
+</div>
+
+<section class="section reviews-grid" id="reviews">
+    <div>
+        <h2>{% trans "Mijozlar sharhlari" %} ({{ reviews|length }})</h2>
+        {% for r in reviews %}
+        <div class="review-item">
+            <div class="review-top">
+                <strong>{{ r.author_name }}</strong>
+                <span class="rating"><svg class="icon icon-sm icon-star"><use href="#i-star"/></svg>{{ r.rating }}</span>
+                <time datetime="{{ r.created_at|date:'c' }}">{{ r.created_at|date:"d.m.Y" }}</time>
+            </div>
+            <p>{{ r.comment }}</p>
+        </div>
+        {% empty %}
+        <p class="muted">{% trans "Hozircha sharhlar yo'q. Birinchi bo'lib fikr qoldiring!" %}</p>
+        {% endfor %}
+    </div>
+
+    <div class="panel">
+        <h3>{% trans "Sharh qoldirish" %}</h3>
+        <form method="post">
+            {% csrf_token %}
+            <input type="hidden" name="action" value="review">
+            <input type="hidden" name="rating" id="review-rating-input" value="5">
+            <span class="small">{% trans "Bahoyingiz" %}</span>
+            <div class="star-picker">
+                {% for n in "12345" %}<button type="button" class="star-btn active" data-star="{{ n }}" aria-label="{{ n }}"><svg class="icon"><use href="#i-star"/></svg></button>{% endfor %}
+            </div>
+            <div class="form-group">
+                <label for="r-name">{% trans "Ismingiz" %}</label>
+                <input type="text" id="r-name" name="author_name" value="{% if user.is_authenticated %}{{ user.get_full_name|default:user.username }}{% endif %}" required>
+            </div>
+            <div class="form-group">
+                <label for="r-text">{% trans "Fikringiz" %}</label>
+                <textarea id="r-text" name="comment" rows="4" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">{% trans "Sharhni yuborish" %}</button>
+        </form>
+    </div>
+</section>
+
+{% if related_products %}
+<section class="section">
+    <div class="section-head"><h2>{% trans "O'xshash mahsulotlar" %}</h2></div>
+    <div class="product-grid">
+        {% for product in related_products %}
+            {% include 'partials/product_card.html' %}
+        {% endfor %}
+    </div>
+</section>
+{% endif %}
+{% endblock %}

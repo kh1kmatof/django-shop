@@ -1,0 +1,12 @@
+{% load i18n %}
+{% get_current_language as LANGUAGE_CODE %}
+<details class="lang">
+    <summary aria-label="Til / Язык / Language"><svg class="icon icon-sm"><use href="#i-globe"/></svg>{% if LANGUAGE_CODE == 'ru' %}Русский{% elif LANGUAGE_CODE == 'en' %}English{% else %}O'zbekcha{% endif %}<svg class="icon icon-sm chevron"><use href="#i-chevron-down"/></svg></summary>
+    <form action="{% url 'set_language' %}" method="post" class="lang-menu">
+        {% csrf_token %}
+        <input name="next" type="hidden" value="{{ request.get_full_path }}">
+        <button name="language" value="uz" lang="uz" {% if LANGUAGE_CODE == 'uz' %}aria-current="true"{% endif %}><b>UZ</b>O'zbekcha<svg class="icon icon-sm"><use href="#i-check"/></svg></button>
+        <button name="language" value="ru" lang="ru" {% if LANGUAGE_CODE == 'ru' %}aria-current="true"{% endif %}><b>RU</b>Русский<svg class="icon icon-sm"><use href="#i-check"/></svg></button>
+        <button name="language" value="en" lang="en" {% if LANGUAGE_CODE == 'en' %}aria-current="true"{% endif %}><b>EN</b>English<svg class="icon icon-sm"><use href="#i-check"/></svg></button>
+    </form>
+</details>

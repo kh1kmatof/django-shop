@@ -1,0 +1,70 @@
+{% extends 'base.html' %}
+{% load i18n %}
+
+{% block title %}{% trans "Profil" %} — ShopFlow{% endblock %}
+
+{% block content %}
+<div class="account">
+    <aside class="account-side">
+        <div class="account-user">
+            <span class="avatar" aria-hidden="true">{{ user.first_name|default:user.username|slice:":1"|upper }}</span>
+            <div>
+                <strong>{{ user.get_full_name|default:user.username }}</strong>
+                <span class="muted small">{{ user.email|default:user.username }}</span>
+            </div>
+        </div>
+        <nav class="account-nav">
+            <a href="{% url 'profile' %}" class="active"><svg class="icon"><use href="#i-user"/></svg>{% trans "Profil" %}</a>
+            <a href="{% url 'orders' %}"><svg class="icon"><use href="#i-package"/></svg>{% trans "Buyurtmalarim" %}{% if orders_count %}<span class="count">{{ orders_count }}</span>{% endif %}</a>
+            <a href="{% url 'wishlist' %}"><svg class="icon"><use href="#i-heart"/></svg>{% trans "Saralanganlar" %}{% if wishlist_count %}<span class="count">{{ wishlist_count }}</span>{% endif %}</a>
+            <a href="{% url 'cart' %}"><svg class="icon"><use href="#i-shopping-cart"/></svg>{% trans "Savat" %}{% if cart_count %}<span class="count">{{ cart_count }}</span>{% endif %}</a>
+            {% if user.is_staff %}<a href="{% url 'dashboard_home' %}"><svg class="icon"><use href="#i-layout-dashboard"/></svg>{% trans "Boshqaruv paneli" %}</a>{% endif %}
+        </nav>
+        <form method="post" action="{% url 'logout' %}">{% csrf_token %}<button type="submit" class="btn btn-outline btn-full"><svg class="icon"><use href="#i-log-out"/></svg>{% trans "Hisobdan chiqish" %}</button></form>
+    </aside>
+
+    <div class="account-main">
+        <h1>{% trans "Profil" %}</h1>
+        <form method="post" class="panel">
+            {% csrf_token %}
+            <h2>{% trans "Shaxsiy ma'lumotlar" %}</h2>
+            <div class="form-row">
+                <div class="form-group"><label for="p-first">{% trans "Ism" %} *</label><input type="text" id="p-first" name="first_name" value="{{ user.first_name }}" maxlength="150" autocomplete="given-name" required></div>
+                <div class="form-group"><label for="p-last">{% trans "Familiya" %}</label><input type="text" id="p-last" name="last_name" value="{{ user.last_name }}" maxlength="150" autocomplete="family-name"></div>
+                <div class="form-group">
+                    <label for="p-email">{% trans "Elektron pochta" %}</label>
+                    <input type="email" id="p-email" name="email" value="{{ user.email }}" maxlength="150" autocomplete="email" {% if has_google %}readonly{% elif user.email %}required{% endif %}>
+                    {% if has_google %}<span class="form-hint">{% trans "Google hisobingizga ulangan, shu sabab o'zgarmaydi." %}</span>{% endif %}
+                </div>
+                <div class="form-group"><label for="p-phone">{% trans "Telefon raqami" %}</label><input type="tel" id="p-phone" name="phone" value="{{ profile.phone }}" maxlength="40" placeholder="+998 90 123 45 67" autocomplete="tel"></div>
+            </div>
+            <h2 class="detail-sub">{% trans "Yetkazib berish manzili" %}</h2>
+            <p class="muted small panel-note">{% trans "Buyurtma berishda avtomatik to'ldiriladi." %}</p>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="p-city">{% trans "Shahar" %}</label>
+                    <select id="p-city" name="city">
+                        <option value="">{% trans "Tanlanmagan" %}</option>
+                        {% for city in cities %}<option value="{{ city }}" {% if city == profile.city %}selected{% endif %}>{{ city }}</option>{% endfor %}
+                    </select>
+                </div>
+                <div class="form-group"><label for="p-address">{% trans "Manzil" %}</label><input type="text" id="p-address" name="address" value="{{ profile.address }}" maxlength="255" placeholder="{% trans 'Tuman, ko‘cha, uy va xonadon raqami' %}" autocomplete="street-address"></div>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg">{% trans "Saqlash" %}</button>
+        </form>
+
+        <form method="post" class="panel">
+            {% csrf_token %}
+            <input type="hidden" name="action" value="password">
+            <input type="text" name="username" value="{{ user.username }}" autocomplete="username" hidden>
+            <h2>{% if has_password %}{% trans "Parolni o'zgartirish" %}{% else %}{% trans "Parol o'rnatish" %}{% endif %}</h2>
+            {% if has_password %}<div class="form-group"><label for="p-current">{% trans "Joriy parol" %}</label><input type="password" id="p-current" name="current_password" autocomplete="current-password" required></div>{% endif %}
+            <div class="form-row">
+                <div class="form-group"><label for="p-new">{% trans "Yangi parol" %}</label><input type="password" id="p-new" name="new_password" autocomplete="new-password" minlength="4" required></div>
+                <div class="form-group"><label for="p-confirm">{% trans "Parolni tasdiqlang" %}</label><input type="password" id="p-confirm" name="confirm_password" autocomplete="new-password" minlength="4" required></div>
+            </div>
+            <button type="submit" class="btn btn-outline btn-lg">{% trans "Parolni saqlash" %}</button>
+        </form>
+    </div>
+</div>
+{% endblock %}

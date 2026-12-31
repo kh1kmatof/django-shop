@@ -1,0 +1,45 @@
+{% load static i18n %}
+{% get_current_language as LANGUAGE_CODE %}
+<!DOCTYPE html>
+<html lang="{{ LANGUAGE_CODE }}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}{% trans "Boshqaruv paneli" %} — ShopFlow{% endblock %}</title>
+    <script>document.documentElement.dataset.theme = localStorage.getItem('shopflow_theme') || 'light';</script>
+    <link rel="icon" href="{% static 'assets/img/favicon.svg' %}" type="image/svg+xml">
+    <link rel="stylesheet" href="{% static 'assets/css/style.css' %}">
+</head>
+<body>
+{% include 'partials/icons.html' %}
+<div class="dash-shell">
+    <aside class="dash-sidebar">
+        <a href="{% url 'dashboard_home' %}" class="brand">Shop<b>Flow</b></a>
+        <nav class="dash-nav">
+            <a href="{% url 'dashboard_home' %}" class="{% if active_tab == 'overview' %}active{% endif %}"><svg class="icon"><use href="#i-layout-dashboard"/></svg>{% trans "Umumiy ko'rinish" %}</a>
+            <a href="{% url 'dashboard_products' %}" class="{% if active_tab == 'products' %}active{% endif %}"><svg class="icon"><use href="#i-package"/></svg>{% trans "Mahsulotlar" %}</a>
+            <a href="{% url 'dashboard_orders' %}" class="{% if active_tab == 'orders' %}active{% endif %}"><svg class="icon"><use href="#i-shopping-bag"/></svg>{% trans "Buyurtmalar" %}</a>
+            <a href="{% url 'dashboard_messages' %}" class="{% if active_tab == 'messages' %}active{% endif %}"><svg class="icon"><use href="#i-message-square"/></svg>{% trans "Xabarlar" %}{% if unread_messages_count %}<span class="dash-pill">{{ unread_messages_count }}</span>{% endif %}</a>
+            <a href="{% url 'dashboard_reviews' %}" class="{% if active_tab == 'reviews' %}active{% endif %}"><svg class="icon"><use href="#i-star"/></svg>{% trans "Sharhlar" %}</a>
+            <a href="{% url 'dashboard_subscribers' %}" class="{% if active_tab == 'subscribers' %}active{% endif %}"><svg class="icon"><use href="#i-mail"/></svg>{% trans "Obunachilar" %}</a>
+            <hr>
+            <a href="{% url 'home' %}"><svg class="icon"><use href="#i-globe"/></svg>{% trans "Saytni ochish" %}</a>
+            <a href="{% url 'admin:index' %}"><svg class="icon"><use href="#i-settings"/></svg>Django Admin</a>
+        </nav>
+        <div class="dash-user">
+            <span>{{ user.get_full_name|default:user.username }}</span>
+            {% include 'partials/language.html' %}
+            <a href="{% url 'logout' %}" class="btn btn-outline btn-sm">{% trans "Chiqish" %}</a>
+        </div>
+    </aside>
+
+    <section class="dash-main">
+        {% for message in messages %}
+        <div class="toast toast-inline flash-toast {% if message.tags == 'error' %}error{% endif %}">{{ message }}</div>
+        {% endfor %}
+        {% block content %}{% endblock %}
+    </section>
+</div>
+<script src="{% static 'assets/js/main.js' %}"></script>
+</body>
+</html>

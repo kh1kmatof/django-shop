@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% load static i18n %}
+
+{% block title %}{% trans "Biz haqimizda" %} — ShopFlow{% endblock %}
+
+{% block content %}
+<section class="about">
+    <div>
+        <h1>{% trans "ShopFlow haqida" %}</h1>
+        <p>{% trans "ShopFlow — Toshkentdagi elektronika do'koni. Smartfon, noutbuk, soat, quloqchin va ular uchun aksessuarlar sotamiz." %}</p>
+        <p>{% trans "Har bir qurilma rasmiy kafolat bilan beriladi. Buyurtmani kuryer yetkazadi, to'lovni karta, naqd pul yoki 12 oyga bo'lib amalga oshirish mumkin." %}</p>
+        <p>{% blocktrans with products=total_products brands=total_brands %}Hozir katalogda {{ brands }} ta brendning {{ products }} ta mahsuloti bor.{% endblocktrans %}</p>
+        <a href="{% url 'products' %}" class="btn btn-primary">{% trans "Katalogni ko'rish" %}</a>
+        <a href="{% url 'contact' %}" class="btn btn-outline">{% trans "Aloqa" %}</a>
+    </div>
+    <img src="{% static 'assets/img/about.webp' %}" alt="" width="1280" height="960">
+</section>
+<section class="section">{% include 'partials/services.html' %}</section>
+<p class="small" style="margin-top:18px"><a href="{% static 'assets/photo-credits.txt' %}" class="link">{% trans "Suratlar mualliflari" %}</a></p>
+{% endblock %}

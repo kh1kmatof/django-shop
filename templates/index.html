@@ -1,0 +1,73 @@
+{% extends 'base.html' %}
+{% load i18n %}
+
+{% block title %}ShopFlow — {% trans "Asosiy sahifa" %}{% endblock %}
+
+{% block content %}
+{% if hero_product %}
+<section class="promo">
+    <div class="promo-main">
+        <div class="promo-text">
+            <h1>{{ hero_product.name }}</h1>
+            <p>{% trans "Rasmiy kafolat bilan. Toshkent bo'ylab 2 soatda yetkazamiz." %}</p>
+            <div class="promo-price">{{ hero_product.formatted_price }} {% trans "so'm" %}{% if hero_product.formatted_old_price %}<s>{{ hero_product.formatted_old_price }}</s>{% endif %}</div>
+            <a href="{% url 'product_detail' hero_product.id %}" class="btn btn-lg">{% trans "Batafsil" %}</a>
+        </div>
+        {% if hero_product.image %}<a href="{% url 'product_detail' hero_product.id %}"><img src="{{ hero_product.image.url }}" alt="{{ hero_product.name }}"></a>{% endif %}
+    </div>
+    <div class="promo-side">
+        {% for product in side_products %}
+        <a href="{% url 'product_detail' product.id %}" class="promo-tile">
+            <div><strong>{{ product.name }}</strong><span>{{ product.formatted_price }} {% trans "so'm" %}</span></div>
+            {% if product.image %}<img src="{{ product.image.url }}" alt="">{% endif %}
+        </a>
+        {% endfor %}
+    </div>
+</section>
+{% endif %}
+
+<section class="section">
+    <div class="section-head"><h2>{% trans "Kategoriyalar" %}</h2></div>
+    <div class="category-grid">
+        {% for cat in categories_data %}
+        <a href="{% url 'products' %}?category={{ cat.slug }}" class="category-card">
+            <h3>{{ cat.label }}</h3>
+            <span>{% blocktrans with n=cat.count %}{{ n }} ta mahsulot{% endblocktrans %}</span>
+            {% if cat.image %}<img src="{{ cat.image.url }}" alt="" loading="lazy">{% endif %}
+        </a>
+        {% endfor %}
+    </div>
+</section>
+
+<section class="section">
+    <div class="section-head">
+        <h2>{% trans "Ommabop mahsulotlar" %}</h2>
+        <a href="{% url 'products' %}" class="link">{% trans "Barchasini ko'rish" %}</a>
+    </div>
+    <div class="product-grid">
+        {% for product in products %}
+            {% include 'partials/product_card.html' %}
+        {% empty %}
+            <p class="muted">{% trans "Hozircha mahsulotlar yo'q." %}</p>
+        {% endfor %}
+    </div>
+</section>
+
+{% if deal_products %}
+<section class="section">
+    <div class="section-head">
+        <h2>{% trans "Chegirmadagi mahsulotlar" %}</h2>
+        <a href="{% url 'products' %}?sort=price_asc" class="link">{% trans "Arzonidan boshlash" %}</a>
+    </div>
+    <div class="product-grid">
+        {% for product in deal_products %}
+            {% include 'partials/product_card.html' %}
+        {% endfor %}
+    </div>
+</section>
+{% endif %}
+
+<section class="section">
+    {% include 'partials/services.html' %}
+</section>
+{% endblock %}

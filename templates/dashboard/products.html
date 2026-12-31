@@ -1,0 +1,44 @@
+{% extends 'dashboard/base_dashboard.html' %}
+{% load i18n %}
+
+{% block content %}
+<div class="dash-header">
+    <h1>{% trans "Mahsulotlar" %} ({{ products|length }})</h1>
+    <a href="{% url 'dashboard_product_create' %}" class="btn btn-primary"><svg class="icon"><use href="#i-plus"/></svg>{% trans "Mahsulot qo'shish" %}</a>
+</div>
+
+<form method="get" class="dash-filter">
+    <input type="search" name="q" value="{{ q }}" class="form-control" placeholder="{% trans 'Mahsulot nomi...' %}" aria-label="{% trans 'Qidiruv' %}">
+    <select name="category" class="form-control" aria-label="{% trans 'Kategoriya' %}">
+        <option value="">{% trans "Barcha kategoriyalar" %}</option>
+        {% for slug, label in categories %}<option value="{{ slug }}" {% if selected_cat == slug %}selected{% endif %}>{{ label }}</option>{% endfor %}
+    </select>
+    <button type="submit" class="btn btn-outline">{% trans "Qidirish" %}</button>
+    {% if q or selected_cat %}<a href="{% url 'dashboard_products' %}" class="btn">{% trans "Tozalash" %}</a>{% endif %}
+</form>
+
+<div class="dash-card dash-table-wrap">
+    <table class="dash-table">
+        <thead><tr><th>{% trans "Mahsulot" %}</th><th>{% trans "Kategoriya" %}</th><th>{% trans "Narxi" %}</th><th>{% trans "Qoldiq" %}</th><th>{% trans "Reyting" %}</th><th><span class="sr-only">{% trans "Amallar" %}</span></th></tr></thead>
+        <tbody>
+            {% for p in products %}
+            <tr>
+                <td><div class="dash-product">{% if p.image %}<img src="{{ p.image.url }}" alt="">{% endif %}<div>{{ p.name }}<div class="muted small">{{ p.brand }}{% if p.is_popular %} · {% trans "Ommabop" %}{% endif %}</div></div></div></td>
+                <td>{{ p.get_category_display }}</td>
+                <td class="nowrap"><strong>{{ p.formatted_price }}</strong></td>
+                <td><span class="{% if p.stock == 0 %}out-stock{% endif %}">{{ p.stock }}</span></td>
+                <td>{{ p.rating }}</td>
+                <td>
+                    <div class="row-actions">
+                        <a href="{% url 'dashboard_product_edit' p.id %}" class="square-btn" title="{% trans 'Tahrirlash' %}" aria-label="{% trans 'Tahrirlash' %}"><svg class="icon icon-sm"><use href="#i-pencil"/></svg></a>
+                        <form method="post" action="{% url 'dashboard_product_delete' p.id %}" data-confirm="{% trans "Haqiqatan ham o'chirmoqchimisiz?" %}">{% csrf_token %}<button type="submit" class="square-btn" title="{% trans "O'chirish" %}" aria-label="{% trans "O'chirish" %}"><svg class="icon icon-sm"><use href="#i-trash-2"/></svg></button></form>
+                    </div>
+                </td>
+            </tr>
+            {% empty %}
+            <tr><td colspan="6" class="none">{% trans "Mahsulot topilmadi" %}</td></tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+{% endblock %}

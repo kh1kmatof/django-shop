@@ -1,0 +1,24 @@
+{% load i18n %}
+<article class="product-card">
+    <div class="card-media">
+        <div class="card-badges">
+            {% if product.discount_percent %}<span class="tag tag-sale">−{{ product.discount_percent }}%</span>{% endif %}
+            {% if product.badge %}<span class="tag">{{ product.badge }}</span>{% endif %}
+        </div>
+        <button type="button" class="wish-btn {% if product.id in wishlist_ids %}liked{% endif %}" data-wish-toggle="{{ product.id }}" title="{% trans 'Saralanganlar' %}" aria-label="{% trans 'Saralanganlar' %}"><svg class="icon"><use href="#i-heart"/></svg></button>
+        <a href="{% url 'product_detail' product.id %}">
+            {% if product.image %}<img src="{{ product.image.url }}" alt="{{ product.name }}" loading="lazy">{% else %}<span class="no-image"><svg class="icon icon-lg"><use href="#i-package"/></svg></span>{% endif %}
+        </a>
+    </div>
+    <div class="card-price {% if product.discount_percent %}has-sale{% endif %}">
+        <span class="price-now">{{ product.formatted_price }} {% trans "so'm" %}</span>
+        {% if product.formatted_old_price %}<span class="price-old">{{ product.formatted_old_price }}</span>{% endif %}
+    </div>
+    <div class="card-monthly">{{ product.monthly_price }} {% trans "so'm" %} × 12 {% trans "oy" %}</div>
+    <a href="{% url 'product_detail' product.id %}" class="card-title">{{ product.name }}</a>
+    <div class="card-info">
+        <span class="rating"><svg class="icon icon-sm icon-star"><use href="#i-star"/></svg>{{ product.rating }}</span>
+        {% if product.stock > 0 %}<span class="in-stock">{% trans "Mavjud" %}</span>{% else %}<span class="out-stock">{% trans "Tugagan" %}</span>{% endif %}
+    </div>
+    {% include 'partials/cart_control.html' with size='md' %}
+</article>

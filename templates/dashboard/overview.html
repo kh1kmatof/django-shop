@@ -1,0 +1,65 @@
+{% extends 'dashboard/base_dashboard.html' %}
+{% load i18n %}
+
+{% block content %}
+<div class="dash-header">
+    <h1>{% trans "Boshqaruv paneli" %}</h1>
+    <a href="{% url 'dashboard_product_create' %}" class="btn btn-primary"><svg class="icon"><use href="#i-plus"/></svg>{% trans "Mahsulot qo'shish" %}</a>
+</div>
+
+<div class="dash-kpi-grid">
+    <div class="dash-kpi"><span>{% trans "Mahsulotlar" %}</span><strong>{{ total_products }}</strong></div>
+    <div class="dash-kpi"><span>{% trans "Buyurtmalar" %}</span><strong>{{ total_orders }}</strong></div>
+    <div class="dash-kpi"><span>{% trans "Yangi buyurtmalar" %}</span><strong>{{ new_orders }}</strong></div>
+    <div class="dash-kpi"><span>{% trans "Obunachilar" %}</span><strong>{{ total_subscribers }}</strong></div>
+    <div class="dash-kpi"><span>{% trans "O'qilmagan xabarlar" %}</span><strong>{{ unread_messages }}</strong></div>
+    <div class="dash-kpi"><span>{% trans "Tushum" %}</span><strong class="nowrap">{{ revenue }} {% trans "so'm" %}</strong></div>
+</div>
+
+<div class="dash-grid-2">
+    <div>
+        <div class="dash-card">
+            <div class="dash-card-head">
+                <h2>{% trans "Oxirgi buyurtmalar" %}</h2>
+                <a href="{% url 'dashboard_orders' %}" class="link small">{% trans "Barchasini ko'rish" %}</a>
+            </div>
+            <div class="dash-table-wrap">
+                <table class="dash-table">
+                    <thead><tr><th>№</th><th>{% trans "Mijoz" %}</th><th>{% trans "Holat" %}</th><th>{% trans "Jami" %}</th><th>{% trans "Sana" %}</th></tr></thead>
+                    <tbody>
+                        {% for o in recent_orders %}
+                        <tr>
+                            <td>{{ o.id }}</td>
+                            <td>{{ o.full_name }}<div class="muted small">{{ o.phone }}</div></td>
+                            <td><span class="status-pill status-{{ o.status }}">{{ o.get_status_display }}</span></td>
+                            <td class="nowrap"><strong>{{ o.formatted_total }}</strong></td>
+                            <td class="muted nowrap">{{ o.created_at|date:"d.m.Y H:i" }}</td>
+                        </tr>
+                        {% empty %}
+                        <tr><td colspan="5" class="none">{% trans "Hozircha buyurtmalar yo'q" %}</td></tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        {% if low_stock_products %}
+        <div class="dash-card">
+            <h2>{% trans "Omborda kam qolgan mahsulotlar" %}</h2>
+            {% for p in low_stock_products %}
+            <div class="mini-line"><a href="{% url 'dashboard_product_edit' p.id %}" class="link">{{ p.name }}</a><span>{{ p.stock }} {% trans "dona" %}</span></div>
+            {% endfor %}
+        </div>
+        {% endif %}
+    </div>
+
+    <div class="dash-card">
+        <h2>{% trans "Faollik" %}</h2>
+        {% for act in activities %}
+        <div class="activity-item">{{ act.action }}<time>{{ act.created_at|date:"d.m.Y H:i" }}</time></div>
+        {% empty %}
+        <p class="muted">{% trans "Hozircha faollik qayd etilmagan." %}</p>
+        {% endfor %}
+    </div>
+</div>
+{% endblock %}

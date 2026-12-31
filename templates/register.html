@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% load i18n %}
+
+{% block title %}{% trans "Ro'yxatdan o'tish" %} — ShopFlow{% endblock %}
+
+{% block content %}
+<div class="auth-box">
+    {% if next %}<p class="notice"><svg class="icon"><use href="#i-lock"/></svg>{% trans "Davom etish uchun avval ro'yxatdan o'ting yoki hisobingizga kiring." %}</p>{% endif %}
+    <h1 style="margin-bottom:20px">{% trans "Ro'yxatdan o'tish" %}</h1>
+    <form method="post">
+        {% csrf_token %}
+        {% if next %}<input type="hidden" name="next" value="{{ next }}">{% endif %}
+        <div class="form-group"><label for="name">{% trans "Ismingiz" %}</label><input type="text" id="name" name="name" autocomplete="name" required></div>
+        <div class="form-group"><label for="email">{% trans "Elektron pochta" %}</label><input type="email" id="email" name="email" autocomplete="email" required></div>
+        <div class="form-group"><label for="password">{% trans "Parol" %}</label><input type="password" id="password" name="password" autocomplete="new-password" minlength="4" required></div>
+        <div class="form-group"><label for="confirm_password">{% trans "Parolni tasdiqlang" %}</label><input type="password" id="confirm_password" name="confirm_password" autocomplete="new-password" required></div>
+        <button type="submit" class="btn btn-primary btn-lg btn-full">{% trans "Hisob yaratish" %}</button>
+    </form>
+    <div class="auth-divider">{% trans "yoki" %}</div>
+    {% trans "Google orqali davom etish" as google_label %}{% include 'partials/google_button.html' with label=google_label %}
+    <div class="auth-footer">{% trans "Allaqachon hisobingiz bormi?" %} <a href="{% url 'login' %}{% if next %}?next={{ next|urlencode:"" }}{% endif %}">{% trans "Kirish" %}</a></div>
+</div>
+{% endblock %}

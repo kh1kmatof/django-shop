@@ -1,0 +1,78 @@
+{% extends 'base.html' %}
+{% load i18n %}
+
+{% block title %}{% trans "Mahsulotlar" %} — ShopFlow{% endblock %}
+
+{% block content %}
+<div class="section-head">
+    <h1>{% if query %}«{{ query }}»{% else %}{% for slug, label in nav_categories %}{% if slug == selected_category %}{{ label }}{% endif %}{% endfor %}{% if not selected_category %}{% trans "Barcha mahsulotlar" %}{% endif %}{% endif %}</h1>
+    <span class="muted">{% blocktrans with n=results_count %}{{ n }} ta mahsulot topildi{% endblocktrans %}</span>
+</div>
+
+<div class="chip-row chip-scroll">
+    <a href="{% url 'products' %}" class="chip {% if not selected_category %}active{% endif %}">{% trans "Barchasi" %}</a>
+    {% for slug, label in nav_categories %}<a href="{% url 'products' %}?category={{ slug }}" class="chip {% if selected_category == slug %}active{% endif %}">{{ label }}</a>{% endfor %}
+</div>
+
+<div class="catalog-layout">
+    <details class="filter-panel" id="filter-panel" open>
+        <summary><svg class="icon"><use href="#i-sliders-horizontal"/></svg>{% trans "Filtrlar" %}</summary>
+        <form method="get" action="{% url 'products' %}">
+            {% if query %}<input type="hidden" name="q" value="{{ query }}">{% endif %}
+            <div class="filter-group">
+                <label for="f-sort">{% trans "Saralash" %}</label>
+                <select name="sort" id="f-sort" class="form-control">
+                    <option value="popular" {% if selected_sort == 'popular' %}selected{% endif %}>{% trans "Ommabop" %}</option>
+                    <option value="newest" {% if selected_sort == 'newest' %}selected{% endif %}>{% trans "Eng yangi" %}</option>
+                    <option value="price_asc" {% if selected_sort == 'price_asc' %}selected{% endif %}>{% trans "Arzonidan qimmatiga" %}</option>
+                    <option value="price_desc" {% if selected_sort == 'price_desc' %}selected{% endif %}>{% trans "Qimmatidan arzoniga" %}</option>
+                    <option value="rating" {% if selected_sort == 'rating' %}selected{% endif %}>{% trans "Yuqori reyting" %}</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label for="f-cat">{% trans "Kategoriya" %}</label>
+                <select name="category" id="f-cat" class="form-control">
+                    <option value="">{% trans "Barchasi" %}</option>
+                    {% for slug, label in nav_categories %}
+                    <option value="{{ slug }}" {% if selected_category == slug %}selected{% endif %}>{{ label }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div class="filter-group">
+                <label for="f-brand">{% trans "Brend" %}</label>
+                <select name="brand" id="f-brand" class="form-control">
+                    <option value="">{% trans "Barcha brendlar" %}</option>
+                    {% for b in brands %}
+                    <option value="{{ b }}" {% if selected_brand == b %}selected{% endif %}>{{ b }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div class="filter-group">
+                <label for="f-min">{% trans "Narx oralig'i (so'm)" %}</label>
+                <div class="pair">
+                    <input type="number" name="min_price" id="f-min" value="{{ min_price }}" class="form-control" placeholder="{% trans 'Dan' %}" min="0">
+                    <input type="number" name="max_price" value="{{ max_price }}" class="form-control" placeholder="{% trans 'Gacha' %}" aria-label="{% trans 'Gacha' %}" min="0">
+                </div>
+            </div>
+            <label class="check"><input type="checkbox" name="in_stock" value="1" {% if in_stock == '1' %}checked{% endif %}>{% trans "Faqat omborda borlar" %}</label>
+            <div class="stack">
+                <button type="submit" class="btn btn-primary btn-full">{% trans "Qo'llash" %}</button>
+                <a href="{% url 'products' %}" class="btn btn-outline btn-full">{% trans "Tozalash" %}</a>
+            </div>
+        </form>
+    </details>
+
+    <div class="product-grid cols-3">
+        {% for product in products %}
+            {% include 'partials/product_card.html' %}
+        {% empty %}
+            <div class="empty">
+                <svg class="icon icon-lg"><use href="#i-search"/></svg>
+                <h2>{% trans "Mahsulot topilmadi" %}</h2>
+                <p>{% trans "Boshqa kalit so'z yoki filtrlarni sinab ko'ring." %}</p>
+                <a href="{% url 'products' %}" class="btn btn-primary">{% trans "Barcha mahsulotlarni ko'rish" %}</a>
+            </div>
+        {% endfor %}
+    </div>
+</div>
+{% endblock %}

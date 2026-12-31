@@ -1,0 +1,161 @@
+{% load static i18n %}
+{% get_current_language as LANGUAGE_CODE %}
+<!DOCTYPE html>
+<html lang="{{ LANGUAGE_CODE }}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>{% block title %}ShopFlow — {% trans "Zamonaviy texnika do'koni" %}{% endblock %}</title>
+    <script>document.documentElement.dataset.theme = localStorage.getItem('shopflow_theme') || 'light';</script>
+    <link rel="icon" href="{% static 'assets/img/favicon.svg' %}" type="image/svg+xml">
+    <link rel="stylesheet" href="{% static 'assets/css/style.css' %}">
+</head>
+<body data-currency="{% trans "so'm" %}"
+      data-not-found="{% trans 'Mahsulot topilmadi' %}"
+      data-error="{% trans "Xatolik yuz berdi. Qayta urinib ko'ring." %}">
+{% include 'partials/icons.html' %}
+{% with page=request.resolver_match.url_name %}
+
+<div class="topbar">
+    <div class="container">
+        <span class="topbar-info"><svg class="icon icon-sm"><use href="#i-phone"/></svg><a href="tel:{{ site_contact.phone|default:'+998 77 712 07 19'|cut:' ' }}">{{ site_contact.phone|default:"+998 77 712 07 19" }}</a></span>
+        <span class="topbar-info hide-md"><svg class="icon icon-sm"><use href="#i-map-pin"/></svg>{{ site_contact.address|default:"Toshkent, O'zbekiston" }}</span>
+        <div class="topbar-right">
+            <a class="topbar-links" href="{% url 'orders' %}">{% trans "Buyurtmalar" %}</a>
+            <a class="topbar-links" href="{% url 'about' %}">{% trans "Biz haqimizda" %}</a>
+            <a class="topbar-links" href="{% url 'contact' %}">{% trans "Aloqa" %}</a>
+            {% include 'partials/language.html' %}
+            <button type="button" id="theme-toggle" class="theme-btn" title="{% trans 'Mavzuni almashtirish' %}" aria-label="{% trans 'Mavzuni almashtirish' %}">
+                <svg class="icon icon-sm i-moon"><use href="#i-moon"/></svg><svg class="icon icon-sm i-sun"><use href="#i-sun"/></svg>
+            </button>
+        </div>
+    </div>
+</div>
+
+<header class="site-header">
+    <div class="container header-main">
+        <button type="button" id="mobile-menu-btn" class="menu-btn" aria-label="{% trans 'Menyu' %}" aria-expanded="false" aria-controls="cat-nav"><svg class="icon"><use href="#i-menu"/></svg></button>
+        <a href="{% url 'home' %}" class="brand">Shop<b>Flow</b></a>
+
+        <div class="search">
+            <form action="{% url 'products' %}" method="get" role="search">
+                <input type="search" id="live-search-input" name="q" value="{{ request.GET.q|default:'' }}" placeholder="{% trans 'Mahsulot qidirish...' %}" aria-label="{% trans 'Qidiruv' %}" autocomplete="off">
+                <button type="submit" aria-label="{% trans 'Qidirish' %}"><svg class="icon"><use href="#i-search"/></svg></button>
+            </form>
+            <div class="search-dropdown" id="live-search-dropdown"></div>
+        </div>
+
+        <div class="header-actions">
+            {% if user.is_staff %}
+            <a href="{% url 'dashboard_home' %}" class="header-action"><svg class="icon"><use href="#i-layout-dashboard"/></svg><span>{% trans "Dashboard" %}</span></a>
+            {% endif %}
+            {% if user.is_authenticated %}
+            <a href="{% url 'profile' %}" class="header-action {% if page == 'profile' %}active{% endif %}" title="{{ user.get_full_name|default:user.username }}"><svg class="icon"><use href="#i-user"/></svg><span>{% trans "Profil" %}</span></a>
+            {% else %}
+            <a href="{% url 'login' %}" class="header-action {% if page == 'login' or page == 'register' %}active{% endif %}"><svg class="icon"><use href="#i-user"/></svg><span>{% trans "Kirish" %}</span></a>
+            {% endif %}
+            <a href="{% url 'wishlist' %}" class="header-action {% if page == 'wishlist' %}active{% endif %}">
+                <svg class="icon"><use href="#i-heart"/></svg><span>{% trans "Saralanganlar" %}</span>
+                <span data-badge="wish" class="badge-count {% if wishlist_count == 0 %}is-zero{% endif %}">{{ wishlist_count }}</span>
+            </a>
+            <a href="{% url 'cart' %}" class="header-action {% if page == 'cart' %}active{% endif %}" {% if not user.is_authenticated %}data-login-required{% endif %}>
+                <svg class="icon"><use href="#i-shopping-cart"/></svg><span>{% trans "Savat" %}</span>
+                <span data-badge="cart" class="badge-count {% if cart_count == 0 %}is-zero{% endif %}">{{ cart_count }}</span>
+            </a>
+        </div>
+    </div>
+
+    <nav class="cat-nav container" id="cat-nav">
+        <ul>
+            <li><a href="{% url 'products' %}" class="{% if page == 'products' and not request.GET.category %}active{% endif %}">{% trans "Barcha mahsulotlar" %}</a></li>
+            {% for slug, label in nav_categories %}
+            <li><a href="{% url 'products' %}?category={{ slug }}" class="{% if request.GET.category == slug %}active{% endif %}">{{ label }}</a></li>
+            {% endfor %}
+            <li class="only-mobile"><a href="{% url 'orders' %}">{% trans "Buyurtmalar" %}</a></li>
+            <li class="only-mobile"><a href="{% url 'about' %}">{% trans "Biz haqimizda" %}</a></li>
+            <li class="only-mobile"><a href="{% url 'contact' %}">{% trans "Aloqa" %}</a></li>
+            {% if user.is_staff %}<li class="only-mobile"><a href="{% url 'dashboard_home' %}">{% trans "Boshqaruv paneli" %}</a></li>{% endif %}
+        </ul>
+    </nav>
+</header>
+<div class="toast-stack" id="toast-stack" role="status">
+    {% for message in messages %}
+    <div class="toast flash-toast {% if message.tags == 'error' %}error{% endif %}">{{ message }}</div>
+    {% endfor %}
+</div>
+
+<main>
+    <div class="container">
+        {% block content %}{% endblock %}
+    </div>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <a href="{% url 'home' %}" class="brand">Shop<b>Flow</b></a>
+                <p>{% trans "Smartfon, noutbuk, soat va aksessuarlar do'koni." %}</p>
+            </div>
+            <div>
+                <h4>{% trans "Xaridorga" %}</h4>
+                <div class="footer-links">
+                    <a href="{% url 'products' %}">{% trans "Katalog" %}</a>
+                    <a href="{% url 'orders' %}">{% trans "Buyurtmalar" %}</a>
+                    <a href="{% url 'wishlist' %}">{% trans "Saralanganlar" %}</a>
+                    <a href="{% url 'about' %}">{% trans "Biz haqimizda" %}</a>
+                    <a href="{% url 'contact' %}">{% trans "Aloqa" %}</a>
+                </div>
+            </div>
+            <div>
+                <h4>{% trans "Kontaktlar" %}</h4>
+                <div class="footer-links">
+                    <span>{{ site_contact.phone|default:"+998 77 712 07 19" }}</span>
+                    <span>{{ site_contact.email|default:"kh1kmatof.official@gmail.com" }}</span>
+                    <span>{{ site_contact.address|default:"Toshkent, O'zbekiston" }}</span>
+                </div>
+            </div>
+            <div>
+                <h4>{% trans "Yangiliklar" %}</h4>
+                <p>{% trans "Yangi mahsulotlar va chegirmalar haqida xat yuboramiz." %}</p>
+                <form method="post" action="{% url 'home' %}" class="newsletter-form">
+                    {% csrf_token %}
+                    <input type="email" name="email" class="form-control" placeholder="{% trans 'Email manzilingiz...' %}" aria-label="Email" required>
+                    <button type="submit" class="btn btn-primary">{% trans "Obuna bo'lish" %}</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© {% now "Y" %} ShopFlow</span>
+            <a href="https://github.com/kh1kmatof" target="_blank" rel="noopener noreferrer" class="github-btn"><svg class="icon"><use href="#i-github"/></svg><span>GitHub<b>kh1kmatof</b></span></a>
+        </div>
+    </div>
+</footer>
+
+<nav class="bottom-nav" aria-label="{% trans 'Menyu' %}">
+    <a href="{% url 'home' %}" {% if page == 'home' %}aria-current="page"{% endif %}><svg class="icon"><use href="#i-house"/></svg>{% trans "Asosiy" %}</a>
+    <a href="{% url 'products' %}" {% if page == 'products' or page == 'product_detail' %}aria-current="page"{% endif %}><svg class="icon"><use href="#i-layout-grid"/></svg>{% trans "Katalog" %}</a>
+    <a href="{% url 'cart' %}" {% if page == 'cart' or page == 'checkout' %}aria-current="page"{% endif %} {% if not user.is_authenticated %}data-login-required{% endif %}><svg class="icon"><use href="#i-shopping-cart"/></svg>{% trans "Savat" %}<span data-badge="cart" class="badge-count {% if cart_count == 0 %}is-zero{% endif %}">{{ cart_count }}</span></a>
+    <a href="{% url 'wishlist' %}" {% if page == 'wishlist' %}aria-current="page"{% endif %}><svg class="icon"><use href="#i-heart"/></svg>{% trans "Sevimli" %}<span data-badge="wish" class="badge-count {% if wishlist_count == 0 %}is-zero{% endif %}">{{ wishlist_count }}</span></a>
+    {% if user.is_authenticated %}
+    <a href="{% url 'profile' %}" {% if page == 'profile' or page == 'orders' %}aria-current="page"{% endif %}><svg class="icon"><use href="#i-user"/></svg>{% trans "Profil" %}</a>
+    {% else %}
+    <a href="{% url 'login' %}" {% if page == 'login' or page == 'register' %}aria-current="page"{% endif %}><svg class="icon"><use href="#i-user"/></svg>{% trans "Kirish" %}</a>
+    {% endif %}
+</nav>
+{% endwith %}
+
+<dialog class="modal" id="auth-dialog" aria-labelledby="auth-title">
+    <button type="button" class="modal-close" data-close-dialog aria-label="{% trans 'Yopish' %}"><svg class="icon"><use href="#i-x"/></svg></button>
+    <span class="modal-icon"><svg class="icon"><use href="#i-lock"/></svg></span>
+    <h2 id="auth-title">{% trans "Avval ro'yxatdan o'ting" %}</h2>
+    <p>{% trans "Savatdan foydalanish va buyurtma berish uchun hisob kerak. Bu bir daqiqa ham olmaydi." %}</p>
+    <div class="stack">
+        <a href="{% url 'register' %}" data-auth-link class="btn btn-primary btn-lg btn-full">{% trans "Ro'yxatdan o'tish" %}</a>
+        <a href="{% url 'login' %}" data-auth-link class="btn btn-outline btn-lg btn-full">{% trans "Hisobim bor, kirish" %}</a>
+    </div>
+</dialog>
+
+<script src="{% static 'assets/js/main.js' %}"></script>
+</body>
+</html>

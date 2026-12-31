@@ -1,0 +1,83 @@
+Photo credits
+=============
+All photos come from Wikimedia Commons. Product photos were changed: background removed,
+perspective straightened, brightness evened out, shop stickers and fingers retouched.
+Modified versions of CC BY-SA photos are shared under the same licence.
+
+iPhone 18 Pro Max
+  file:    media/products/iphone18.webp
+  source:  https://commons.wikimedia.org/wiki/File:IPhone_18_Pro_Max_(burgundy_model)_-_2.jpg
+  author:  Kyu3a
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+
+Samsung Galaxy S26 Ultra
+  file:    media/products/galaxy_s26_ultra.webp
+  source:  https://commons.wikimedia.org/wiki/File:Galaxy_S26_Ultra_-_4.jpg
+  author:  Kyu3a
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+
+Xiaomi 17 Pro
+  file:    media/products/xiaomi_17_pro.webp
+  source:  https://commons.wikimedia.org/wiki/File:Xiaomi_17_Pro.jpg
+  author:  茅野ふたば
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+
+MacBook Pro 16" (photo: 2021 model, same body)
+  file:    media/products/macbook_pro_m4.webp
+  source:  https://commons.wikimedia.org/wiki/File:MacBook_Pro_16_(M1_Pro,_2021)_-_Wikipedia_(2).jpg
+  author:  Premeditated
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+
+ASUS ROG Zephyrus G14
+  file:    media/products/rog_zephyrus_g14.webp
+  source:  https://commons.wikimedia.org/wiki/File:Tokyo-Game-Show-2025_0121.jpg
+  author:  RuinDig/Yuki Uchida
+  licence: CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+
+Dell XPS 15 (photo: 2017 model)
+  file:    media/products/dell_xps_15.webp
+  source:  https://commons.wikimedia.org/wiki/File:DELL_XPS_13_and_15_(37719172172).jpg
+  author:  Tinh tế Photo
+  licence: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+
+Apple Watch Ultra 3 (photo: first Ultra, same case)
+  file:    media/products/apple_watch_ultra3.webp
+  source:  https://commons.wikimedia.org/wiki/File:Apple_Watch_Ultra_-_3.jpg
+  author:  KKPCW（Kyu3）
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+
+Samsung Galaxy Watch6 Classic
+  file:    media/products/galaxy_watch6_classic.webp
+  source:  https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Watch6_Classic_43mm.jpg
+  author:  Mattmates
+  licence: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+
+AirPods Max 2 (photo: first generation, same design)
+  file:    media/products/airpods_max2.webp
+  source:  https://commons.wikimedia.org/wiki/File:Apple_airpods_max_3.jpg
+  author:  Arne Müseler
+  licence: CC BY-SA 3.0 de https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
+
+Sony WH-CH500
+  file:    media/products/sony_wh_ch500.webp
+  source:  https://commons.wikimedia.org/wiki/File:Sony_WH-CH500-40869.jpg
+  author:  Raimond Spekking
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+
+Logitech MX Master 3S
+  file:    media/products/logitech_mx_master_3s.webp
+  source:  https://commons.wikimedia.org/wiki/File:Logitech_MX_Master_3S_HS08.jpg
+  author:  Hayden Schiff
+  licence: CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+
+Keychron K8
+  file:    media/products/keychron_k8.webp
+  source:  https://commons.wikimedia.org/wiki/File:Keychron_K8_Non-Backlight_Wireless_Mechanical_Keyboard_-_52766711146_(cropped).jpg
+  author:  Triple-green
+  licence: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+
+About page photo
+  file:    static/assets/img/about.webp
+  source:  https://commons.wikimedia.org/wiki/File:IPhone_18_Pro_and_Pro_Max.jpg
+  author:  Kyu3a
+  licence: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
