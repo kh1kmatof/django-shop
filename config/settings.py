@@ -22,18 +22,30 @@ DEBUG = os.getenv('DEBUG', 'False' if ON_VERCEL else 'True').lower() in ('true',
 
 ALLOWED_HOSTS = [
     h.strip()
-    for h in os.getenv('ALLOWED_HOSTS', '127.0.0.1,localhost').split(',')
+    for h in os.getenv('ALLOWED_HOSTS', '127.0.0.1,localhost,.vercel.app').split(',')
     if h.strip()
 ]
 
+CSRF_TRUSTED_ORIGINS = [
+    'https://*.vercel.app',
+]
+
 if ON_VERCEL:
-    # Vercel only routes hosts that belong to this project, so its domain is safe to accept.
-    ALLOWED_HOSTS.append('.vercel.app')
-    if os.getenv('VERCEL_PROJECT_PRODUCTION_URL'):
-        ALLOWED_HOSTS.append(os.environ['VERCEL_PROJECT_PRODUCTION_URL'])
+    if '.vercel.app' not in ALLOWED_HOSTS:
+        ALLOWED_HOSTS.append('.vercel.app')
+
+    prod_url = os.getenv('VERCEL_PROJECT_PRODUCTION_URL', '').strip()
+    if prod_url:
+        if prod_url not in ALLOWED_HOSTS:
+            ALLOWED_HOSTS.append(prod_url)
+        prod_origin = f'https://{prod_url}'
+        if prod_origin not in CSRF_TRUSTED_ORIGINS:
+            CSRF_TRUSTED_ORIGINS.append(prod_origin)
+
     SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https')
     SESSION_COOKIE_SECURE = True
     CSRF_COOKIE_SECURE = True
+    ACCOUNT_DEFAULT_HTTP_PROTOCOL = 'https'
     ALLAUTH_TRUSTED_CLIENT_IP_HEADER = 'x-real-ip'
 
 INSTALLED_APPS = [
@@ -54,6 +66,7 @@ INSTALLED_APPS = [
 
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
+    'whitenoise.middleware.WhiteNoiseMiddleware',
     'django.contrib.sessions.middleware.SessionMiddleware',
     'django.middleware.locale.LocaleMiddleware',
     'django.middleware.common.CommonMiddleware',
@@ -94,7 +107,12 @@ WSGI_APPLICATION = 'config.wsgi.application'
 DATABASE_URL = os.getenv('DATABASE_URL') or os.getenv('POSTGRES_URL')
 if DATABASE_URL:
     DATABASES = {
-        'default': dj_database_url.parse(DATABASE_URL, conn_max_age=60, conn_health_checks=True),
+        'default': dj_database_url.parse(
+            DATABASE_URL,
+            conn_max_age=60,
+            conn_health_checks=True,
+            ssl_require=ON_VERCEL,
+        ),
     }
     # Hosted Postgres is usually behind a connection pooler, which does not keep cursors.
     DATABASES['default']['DISABLE_SERVER_SIDE_CURSORS'] = True
@@ -134,11 +152,11 @@ TIME_ZONE = 'Asia/Tashkent'
 USE_I18N = True
 USE_TZ = True
 
-STATIC_URL = 'static/'
+STATIC_URL = '/static/'
 STATICFILES_DIRS = [BASE_DIR / 'static']
 STATIC_ROOT = BASE_DIR / 'staticfiles'
 
-MEDIA_URL = 'media/'
+MEDIA_URL = '/media/'
 MEDIA_ROOT = BASE_DIR / 'media'
 
 if ON_VERCEL:
